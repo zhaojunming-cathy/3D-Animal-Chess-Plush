@@ -1,0 +1,171 @@
+{
+  "artifacts": {
+    "game": "bb3af275722a0e5cdeb38f083d7e37435091cb0f1061a5ed851696f2d38fa086",
+    "web": "a5606c3e9aab8c58ee7679c240fcec360237ee72c77747f6744435026f02c05e",
+    "fixture": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07"
+  },
+  "results": [
+    {
+      "group": "rules",
+      "label": "规则与关卡",
+      "engine": "node",
+      "source": "源码/test-rules.mjs",
+      "args": [
+        "--solve"
+      ],
+      "time": "2026-12-30T16:59:05.397Z",
+      "passed": true,
+      "seconds": 17.486
+    },
+    {
+      "group": "rules",
+      "label": "每日与存档",
+      "engine": "node",
+      "source": "工具/规则与存档.mjs",
+      "args": [],
+      "time": "2026-12-30T16:59:22.890Z",
+      "passed": true,
+      "seconds": 36.112
+    },
+    {
+      "group": "rules",
+      "label": "击掌对齐",
+      "engine": "node",
+      "source": "工具/击掌实测.mjs",
+      "args": [
+        "--verify"
+      ],
+      "time": "2026-12-30T16:59:59.002Z",
+      "passed": true,
+      "seconds": 5.556
+    },
+    {
+      "group": "rules",
+      "label": "三星路线",
+      "engine": "node",
+      "source": "源码/guide.mjs",
+      "args": [],
+      "time": "2026-12-30T17:00:04.559Z",
+      "passed": true,
+      "seconds": 0.457
+    },
+    {
+      "group": "art",
+      "label": "角色预览编译",
+      "engine": "node",
+      "source": "源码/bundle.mjs",
+      "args": [
+        "--lineup"
+      ],
+      "time": "2026-12-30T17:00:05.017Z",
+      "passed": true,
+      "seconds": 4.938
+    },
+    {
+      "group": "art",
+      "label": "表情与网格",
+      "engine": "chromium",
+      "source": "工具/验面.mjs",
+      "args": [],
+      "time": "2026-12-30T17:00:09.956Z",
+      "passed": true,
+      "seconds": 28.552
+    },
+    {
+      "group": "interaction",
+      "label": "棋盘落点",
+      "engine": "chromium",
+      "source": "源码/input-test.mjs",
+      "args": [],
+      "time": "2026-12-30T17:00:38.509Z",
+      "passed": true,
+      "seconds": 73.629,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    },
+    {
+      "group": "interaction",
+      "label": "动物操作",
+      "engine": "chromium",
+      "source": "源码/test-cast.mjs",
+      "args": [],
+      "time": "2026-12-30T17:01:52.442Z",
+      "passed": true,
+      "seconds": 67.739,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    },
+    {
+      "group": "interaction",
+      "label": "通关",
+      "engine": "chromium",
+      "source": "源码/test-game.mjs",
+      "args": [],
+      "time": "2026-12-30T17:03:00.271Z",
+      "passed": true,
+      "seconds": 66.773,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    },
+    {
+      "group": "interaction",
+      "label": "大厅",
+      "engine": "chromium",
+      "source": "工具/大厅.mjs",
+      "args": [],
+      "time": "2026-12-30T17:04:07.123Z",
+      "passed": true,
+      "seconds": 65.057,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    },
+    {
+      "group": "interaction",
+      "label": "功能",
+      "engine": "chromium",
+      "source": "工具/玩法检查.mjs",
+      "args": [],
+      "time": "2026-12-30T17:05:12.285Z",
+      "passed": true,
+      "seconds": 28.62,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    },
+    {
+      "group": "interaction",
+      "label": "外观",
+      "engine": "chromium",
+      "source": "工具/外观.mjs",
+      "args": [],
+      "time": "2026-12-30T17:05:40.994Z",
+      "passed": true,
+      "seconds": 73.176,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    },
+    {
+      "group": "interaction",
+      "label": "对阵",
+      "engine": "chromium",
+      "source": "工具/对阵检查.mjs",
+      "args": [],
+      "time": "2026-12-30T17:06:54.405Z",
+      "passed": true,
+      "seconds": 76.884,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    },
+    {
+      "group": "interaction",
+      "label": "绘制统计",
+      "engine": "chromium",
+      "source": "工具/溪谷检查.mjs",
+      "args": [],
+      "time": "2026-12-30T17:08:11.506Z",
+      "passed": true,
+      "seconds": 55.034,
+      "bundle": "bd8d1b3b4912e5cbaba6717685e0315d911d91d7745e4a7fd90849908e427e07",
+      "build": "fixture"
+    }
+  ]
+}

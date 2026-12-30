@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f2e7">
+<title>竹影木灵 · 棋谷奇遇｜游戏与美术</title>
+<link rel="icon" href="素材/棋谷图标.svg">
+<style>
+:root{--fern:#1f5849;--ink:#163d35;--orange:#b24e2b;--light:#fffef7;--muted:#546c61;--serif:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;--kai:"Kaiti SC",STKaiti,KaiTi,var(--serif)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;font:16px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:radial-gradient(82% 850px at 79% 2%,#d8e7d3c9,transparent 95%),radial-gradient(49% 550px at 6% 6%,#f5e5c9,transparent 97%),#f7f5eb}
+a{color:inherit;text-decoration:none}button{cursor:pointer;font:inherit;color:inherit;background:none;border:0;padding:0}button,input,a{-webkit-tap-highlight-color:#9abf9233;touch-action:manipulation}
+:focus-visible{outline:3px solid #b47130;outline-offset:4px}
+img,video{display:block;width:100%;height:auto}svg{width:1.3em;height:1.3em;display:block;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.85;stroke:currentColor;fill:none}
+p,h1,h2,h3,figure{margin:0}p{color:var(--muted);line-height:1.89}
+main,header,footer{width:min(1240px,91vw);margin:auto}
+header,nav,header a,.begin,.signature,.label,.switches,.play,.link,footer,.row,.roles,.files>a,.chip{display:flex;align-items:center}
+header{padding:24px 0 19px;justify-content:space-between;border-bottom:1px solid #a1b48d55;gap:20px}
+.signature{gap:11px;font:900 21px/1 var(--serif);letter-spacing:.14em}
+.signature img{width:39px;height:39px;border-radius:32%;box-shadow:0 4px 10px #255d4520}
+nav{gap:2.25em;font-size:14.5px;color:var(--fern);font-weight:650}
+nav a:hover,.link:hover,footer a:hover{text-decoration:underline;text-underline-offset:6px}
+.chip,.begin{gap:8px;border-radius:100px;justify-content:center;white-space:nowrap;background:var(--fern);color:var(--light);font-weight:680;box-shadow:0 2px #163d35,0 6px 16px #1d553917;padding:9px 20px;font-size:15px}
+.lead{display:grid;grid-template-columns:34fr 66fr;gap:1.8vw;align-items:center;padding:clamp(39px,5.1vw,84px) 0 clamp(34px,4vw,74px)}
+.lead h1{font:850 clamp(48px,5.6vw,83px)/1.3 var(--kai);letter-spacing:.047em;white-space:nowrap;transform:translateX(-.049em);margin:.157em 0 .16em}
+.lead h1 em{display:inline-block;background:#b84c2b;color:#ffedbc;font:800 .227em/1.1 var(--serif);padding:.4em .18em;writing-mode:vertical-rl;letter-spacing:.08em;border-radius:.229em;vertical-align:middle;box-shadow:0 0 0 1px #b84c2b,inset 0 0 0 2px #fce6af;transform:rotate(4deg) translateY(-12%);margin-left:.24em}
+.lead p{max-width:21em;font-size:clamp(15px,1.29vw,19px);margin-right:1em;text-wrap:pretty}
+.label{gap:9px;font:750 14px/1.4 var(--serif);letter-spacing:.18em;color:#99552e}
+.label:before{content:"";display:block;width:27px;height:1px;background:#c79752}
+.roles{margin-top:1.93em;gap:1.25em;flex-wrap:wrap}
+.begin{font-size:clamp(16px,1.4vw,19px);padding:.77em 1.52em;box-shadow:0 3px #123d33,0 7px 0 -1px #dfc592,0 9px 17px #244e3424;gap:1.08em;border:1px solid #9dbf93}
+.begin:hover,.chip:hover{background:#29745b}
+.link{gap:.5em;font-size:14.5px;font-weight:650}
+.movie{min-width:0;position:relative}
+.frame{position:relative;border-radius:25px;overflow:hidden;background:#163d35;aspect-ratio:16/9;box-shadow:0 7px #fff9ec,0 11px 0 #d0b182,0 16px 50px #13442e2b}
+.frame video{height:100%;width:100%;object-fit:contain;background:#16362f}
+.frame:not(.on) video{object-fit:cover}
+.frame .play{position:absolute;bottom:6.2%;left:4.3%;border-radius:32px;gap:10px;color:#fff9de;font-size:clamp(14px,1.16vw,17px);padding:7px 19px 7px 8px;border:1px solid #ffe9b494;background:#173d36d9;backdrop-filter:blur(15px);font-weight:650}
+.play b{display:grid;place-items:center;border-radius:50%;width:35px;height:35px;background:#ffe1a9;color:#8f4a22}.play svg{fill:currentColor;width:17px;height:17px;transform:translateX(1px)}
+.frame.on .play{display:none}
+.row{justify-content:space-between;gap:.72em;flex-wrap:wrap}
+.movie .row{margin-top:24px;gap:8px;color:#44584e}
+#file{padding:.23em .2em;font-size:14px;font-weight:550;color:#555d51}
+.switches{flex-wrap:wrap;gap:7px}
+.switches button{font-weight:650;font-size:14px;white-space:nowrap;border-radius:40px;min-height:37px;padding:5px 12px;line-height:1.1;transition:background .16s}
+.switches button[aria-pressed="true"]{background:#d4e4cd;color:#1c513b;box-shadow:inset 0 0 0 1px #a7c29d9e}
+.switches button:hover{background:#f2e4c7}
+section[id]{padding:clamp(40px,5vw,71px) 0;border-top:1px solid #a2b48f62}
+h2{font:850 clamp(27px,2.9vw,42px)/1.37 var(--serif);margin:.3em 0 .1em;letter-spacing:.055em}
+.head{margin-bottom:1.84em}
+.screens{display:grid;grid-template-columns:3.46fr 1fr;align-items:center;gap:clamp(15px,2.1vw,31px)}
+.shot{cursor:zoom-in;padding:0;border:5px solid #fffaf1;box-shadow:0 3px 2px #cab892,0 17px 35px #35381711;border-radius:19px;overflow:hidden;display:block}
+.shot img{width:100%;height:auto}
+.screens .shot:first-child{aspect-ratio:1.598}.screens .shot:last-child{aspect-ratio:.466;border-radius:25px}
+.word{margin-top:1.6em;display:flex;gap:25px;justify-content:space-between}
+.word>p{font-size:15px;max-width:52em}.word .link{flex:none}
+.deck{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(15px,2.1vw,33px);margin-top:2em}
+.card{min-width:0}
+.card button{display:block;cursor:zoom-in;box-shadow:0 1px 1px #bfaf8a,0 10px 24px #5f472018;overflow:hidden;border-radius:9px;transition:.26s transform;aspect-ratio:4/5}
+.card button:hover{transform:translateY(-6px) rotate(1.1deg)}
+.card .row{margin:14px 4px 0;display:flex;flex-wrap:nowrap;gap:5px}
+.card a{color:var(--fern);padding:5px 0;gap:3px;line-height:1.25}
+.card .row a:last-child{color:#786042;font-size:13px}
+.director{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(26px,4.5vw,68px);align-items:center}
+.files{margin-top:18px}.files>a{padding:14px 0;border-top:1px solid #a8b99873;gap:16px;line-height:1.5}
+.files b{font-size:17px}.files small{display:block;color:var(--muted);margin-top:3px;font-size:13px}
+.files a>svg{margin-left:auto;color:var(--orange);flex:none}.files>a:hover b{color:#ae5428}
+.art .shot{aspect-ratio:5/3;background:#fff6da}.art .switches{margin-top:18px;justify-content:center;gap:4px}
+footer{font-size:14px;line-height:1.68;gap:20px;justify-content:space-between;padding:22px 0 43px;border-top:1px solid #a2b48f62;color:#4b6558}footer a{font-weight:650}
+dialog{border:none;max-width:95vw;max-height:95dvh;border-radius:13px;padding:0;box-shadow:0 19px 92px #08130c57;background:#fffcf1;color:#234b3c}dialog::backdrop{background:#0c211ed4;backdrop-filter:blur(8px)}
+dialog img{width:auto;height:auto;max-height:calc(94dvh - 60px);max-width:94vw;object-fit:contain;margin:auto}
+dialog .row{padding:8px 15px}dialog .row div{display:flex;gap:14px}dialog button{font-size:14px;font-weight:700;padding:4px 5px}dialog a{font-size:14px;color:#934521}
+@media(max-width:1020px){
+  .lead{grid-template-columns:34fr 66fr;gap:1.15vw}.lead h1{font-size:5.42vw}.lead p{font-size:14px}.roles{gap:16px;margin-top:1.44em}.begin{padding:11px 19px}.lead .link{font-size:13px}
+  .movie .switches{gap:0}.movie .switches button{font-size:13px;padding:6px 8px}.play b{width:29px;height:29px}
+  .deck{gap:19px}.card .row{margin:12px 0 0}.card a{font-size:13px}.card .row a:last-child{font-size:12px}
+  .head{margin-bottom:1em}.row .switches{gap:1px}.director{grid-template-columns:1.42fr 1fr}
+}
+@media(max-width:780px){
+  main,header,footer{width:min(92vw,622px)}
+  header{padding:16px 0;gap:11px}nav{display:none}.signature{font-size:18px}.signature img{width:34px;height:34px}
+  .lead{grid-template-columns:100%;gap:29px;padding:28px 0 31px}.lead h1{font-size:clamp(44px,12.55vw,64px);line-height:1.14;margin-top:11px}.lead p{max-width:34em;font-size:15px;margin:0}
+  .roles{margin-top:1em;gap:1.51em}.lead .link{font-size:14px}.begin{padding:11px 23px}.frame{border-radius:16px}.frame .play{padding:5px 12px 5px 5px;font-size:13px;gap:7px}
+  .label{font-size:12px}.head p,.word p,.director p{font-size:14px}.switches button,.art button:not(.shot){font-size:13px;padding:6px 9px}
+  .movie .row{justify-content:center;margin-top:21px}.movie .switches{width:100%;justify-content:space-between}.movie .switches button{min-height:34px}#file{font-size:13px}
+  .screens{grid-template-columns:1fr;gap:22px;justify-items:center}.shot{border:3px solid #fffaf1;border-radius:12px}.screens .shot:last-child{width:min(71%,290px);border-radius:18px}
+  .word{margin-top:1.36em;flex-direction:column;gap:9px}.deck{grid-template-columns:1fr 1fr;gap:21px 14px;margin-top:1.55em}
+  .card .row{margin-top:8px}.card a{font-size:13px}.card .row a:last-child{font-size:12px}
+  .director{grid-template-columns:100%;gap:23px}.director .art{grid-row:2}.files b{font-size:16px}
+  footer{align-items:flex-start;flex-wrap:wrap;gap:13px;font-size:13px}.chip{font-size:13px;padding:8px 15px}
+  .frame.on.vertical{max-width:330px;aspect-ratio:390/844;margin-inline:auto}
+  .frame:not(.on).vertical video{object-fit:contain}
+  .frame:not(.on).vertical{aspect-ratio:390/844;width:min(66vw,280px);margin:auto}
+}
+@media(min-width:781px){.frame.vertical video{object-fit:contain}.frame.vertical{background:#163d35}.frame.on.vertical video{height:min(81vh,780px);width:auto;margin:auto}.frame.on.vertical{aspect-ratio:auto}}
+@media(max-width:352px){.movie .switches button{font-size:12px;padding:5px 6px}.switches button{font-size:12px;padding:5px 7px}.roles{gap:1em}.card .row a:last-child{font-size:11px}.card a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+<symbol id="go" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="case" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5Zm0 13Q4 16 7 16h13M9 7h6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="film" viewBox="0 0 24 24"><path d="M6 4 20 12 6 20Z"/></symbol>
+</defs></svg>
+<header id="top">
+<a class="signature" href="#top"><img src="素材/棋谷图标.svg" alt="">山间动物棋</a>
+<nav aria-label="作品导航"><a href="美术/狮虎表演台.html">狮虎表演台</a><a href="#play">两端实机</a><a href="#library">八兽谱</a><a href="#source">美术工程</a></nav>
+<a class="chip" href="竹影木灵-棋谷奇遇.html">进入大厅 <svg><use href="#go"/></svg></a>
+</header>
+<main>
+<div class="lead" id="films">
+<div>
+<div class="label">棋谷奇遇</div>
+<h1>竹影木灵<em>棋谷</em></h1>
+<p>山芽蛋里藏着谁？小虎刚抬起爪子打招呼，身旁的小狮子已经吸足了一口气。</p>
+<div class="roles">
+<a class="begin" href="竹影木灵-棋谷奇遇.html?mode=lesson">敲开第一颗蛋 <svg><use href="#go"/></svg></a>
+<a class="link" href="竹影木灵-棋谷奇遇.html?clip=1"><svg><use href="#film"/></svg>互动小剧场</a>
+</div>
+</div>
+<div class="movie">
+<div class="frame" id="frame">
+<video id="feature" playsinline preload="none" poster="预览/初遇-招手.png" aria-label="狮虎初遇"></video>
+<button type="button" class="play" id="watch"><b><svg><use href="#film"/></svg></b><span>播放狮虎初遇 · 7 秒</span></button>
+</div>
+<div class="row">
+<div class="switches" id="filmsList" aria-label="切换影片"></div>
+<a class="link" id="file" download><svg><use href="#save"/></svg>保存影片</a>
+</div>
+</div>
+</div>
+<section id="play">
+<div class="row head">
+<div><div class="label">电脑横屏 · 手机竖屏</div><h2>一张棋盘，两种视角</h2></div>
+<div class="switches" id="stills" aria-label="切换游戏画面"></div>
+</div>
+<div class="screens">
+<button class="shot" data-big><img id="pc" alt="电脑对弈" width="1440" height="900" src="预览/实机画面/电脑-对弈.png"></button>
+<button class="shot" data-big><img id="phone" alt="手机对弈" width="780" height="1688" src="预览/实机画面/手机-对弈.png"></button>
+</div>
+<div class="word">
+<p>红青双方各八只木灵，每回合可以敲开一颗蛋，或把己方木灵移动一格。小数字能吃大数字，同级一起退场。最小的小鼠偏偏能吓跑最大的象。</p>
+<a class="link" href="竹影木灵-棋谷奇遇.html?mode=welcome">试试小鼠惊象 <svg><use href="#go"/></svg></a>
+</div>
+</section>
+<section id="library">
+<div class="row head">
+<div><div class="label">木灵明信片</div><h2>八兽各有一招</h2><p>点卡片看大图，点「逗一逗」转动木雕、摸摸耳朵，或选一位对手试演吃子。</p></div>
+<a class="link" href="竹影木灵-棋谷奇遇.html?gallery=3">打开八兽谱<svg><use href="#go"/></svg></a>
+</div>
+<div id="cards" class="deck"></div>
+</section>
+<section id="source" class="director">
+<div class="art">
+<button class="shot" data-big><img id="ensemble" src="预览/动作室-碰个爪.png" width="1250" height="750" loading="lazy" alt="八兽击掌"></button>
+<div class="switches" id="moments" aria-label="切换动作室剧照"></div>
+</div>
+<div>
+<div class="label">Blender · 可编辑工程</div>
+<h2>从木雕到表演</h2>
+<p>打开工程，按空格播放。时间线标出了每个动作的起点，可以单独调整表情、手脚和镜头。</p>
+<div class="files">
+<a href="美术/狮虎表演台.html"><div><b>逐帧看狮虎初遇</b><small>双人表演曲线 · 八个瞬间 · 慢放与逐帧</small></div><svg><use href="#go"/></svg></a>
+<a href="美术/狮虎初遇.blend" download><div><b>狮虎初遇</b><small>7 秒双人短片 · 210 帧 · 表情与摄影机</small></div><svg><use href="#save"/></svg></a>
+<a href="美术/八兽动作室.blend" download><div><b>八兽动作室</b><small>每只 18 个片段 · 四组搭档 · 60 帧 / 秒</small></div><svg><use href="#save"/></svg></a>
+<a href="美术/八兽表情工坊.blend" download><div><b>八兽表情工坊</b><small>平静底姿与 12 种表情 · 可编辑形态键</small></div><svg><use href="#save"/></svg></a>
+<a href="美术/青岚溪谷.blend" download><div><b>青岚溪谷</b><small>木棋台、山岸、溪水与小桥</small></div><svg><use href="#save"/></svg></a>
+</div>
+</div>
+</section>
+</main>
+<footer><span>竹影木灵 · 棋谷奇遇　1.0.0</span><a href="竹影木灵-棋谷奇遇.html?daily=1">挑战今日残局</a><a href="#top">返回顶部 ↑</a></footer>
+<dialog aria-label="查看原图" id="zoom">
+<img id="detail" alt="">
+<div class="row"><a id="saveCopy" download>保存图片</a><div><button id="before">上一张</button><button id="next">下一张</button><button id="done">关闭</button></div></div>
+</dialog>
+<script>
+const el=id=>document.getElementById(id)
+const film=el('feature'),frame=el('frame'),start=el('watch')
+const shows=[
+ ['狮虎短片','狮虎初遇-Blender实渲','初遇-招手','狮虎初遇 · 7 秒'],
+ ['电脑实机','棋谷奇遇-电脑实机','实机画面/电脑-大厅','电脑实机 · 30 秒'],
+ ['手机实机','棋谷奇遇-手机实机','实机画面/手机-大厅','竖屏实机 · 30 秒'],
+ ['八兽出招','八兽谱-八种绝招','实机画面/手机-八兽谱','八兽出招 · 23 秒']
+]
+function choose(group,list,fn){
+ const buttons=[]
+ const select=i=>{
+   buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+   fn(i,list[i])
+ }
+ list.forEach((label,i)=>{
+    const b=document.createElement('button')
+    b.type='button';b.textContent=label;b.onclick=()=>select(i)
+    buttons.push(b);el(group).append(b)
+ })
+ select(0)
+}
+choose('filmsList',shows.map(s=>s[0]),i=>{
+ const [tab,file,image,text]=shows[i]
+ film.pause();film.controls=false;frame.classList.remove('on')
+ frame.classList.toggle('vertical',i>1)
+ film.poster='预览/'+image+'.png';film.setAttribute('aria-label',text)
+ el('file').href=film.src='预览/'+file+'.mp4'
+ start.lastElementChild.textContent='播放'+text
+ film.load()
+})
+function watch(){
+ if(frame.classList.contains('on'))return
+ frame.classList.add('on');film.controls=true
+ film.play().catch(()=>{frame.classList.remove('on');film.controls=false;start.lastElementChild.textContent='轻点重试播放'})
+}
+start.onclick=watch
+film.onclick=watch
+choose('stills',['对弈','敲蛋','孵化','狮吼','鼠吃象','月涧'],(_,name)=>{
+ for(let key of ['pc','phone']){
+    const side=key==='pc'?'电脑':'手机'
+    el(key).src='预览/实机画面/'+side+'-'+name+'.png'
+    el(key).alt=side+'实机 · '+name
+ }
+})
+choose('moments',['碰个爪','招手与受惊','各显神通','山芽破壳'],(_,name)=>{
+ el('ensemble').src='预览/动作室-'+name+'.png';el('ensemble').alt='八兽动作室 · '+name
+})
+const records=['大象','狮子','老虎','花豹','灰狼','小狗','小猫','小鼠']
+const models=['Elephant','Lion','Tiger','Leopard','Wolf','Dog','Cat','Mouse']
+records.forEach((name,i)=>{
+ const item=document.createElement('div')
+ item.className='card'
+ item.innerHTML='<button data-big><img loading="lazy" width="1080" height="1350" alt="'+name+'的明信片" src="预览/明信片/'+(i+1)+'-'+name+'.png"></button>'+
+ '<div class="row"><a class="link" href="竹影木灵-棋谷奇遇.html?gallery='+(i+1)+'" aria-label="逗一逗'+name+'">逗一逗 <svg><use href="#go"/></svg></a>'+
+ '<a class="link" download href="美术/八兽动画/'+models[i]+'.glb" aria-label="保存'+name+'的动画文件">动画 GLB</a></div>'
+ el('cards').append(item)
+})
+const gallery=[...document.querySelectorAll('[data-big]')],zoom=el('zoom')
+let at=0
+function large(i){
+ at=(i+gallery.length)%gallery.length
+ const original=gallery[at].querySelector('img')
+ el('detail').src=el('saveCopy').href=original.src;el('detail').alt=original.alt
+ if(!zoom.open){film.pause();zoom.showModal()}
+}
+gallery.forEach((b,i)=>b.onclick=()=>large(i))
+el('before').onclick=()=>large(at-1);el('next').onclick=()=>large(at+1)
+el('done').onclick=()=>zoom.close()
+zoom.onclick=e=>{if(e.target===zoom)zoom.close()}
+zoom.onkeydown=e=>{if(e.key==='ArrowLeft')large(at-1);if(e.key==='ArrowRight')large(at+1)}
+</script>
+</body>
+</html>

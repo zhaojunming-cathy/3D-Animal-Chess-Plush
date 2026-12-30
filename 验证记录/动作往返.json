@@ -1,0 +1,66 @@
+{
+  "Elephant": {
+    "nodes": 34,
+    "tracks": 316,
+    "checked": 180,
+    "worst": 4.348341819948587e-7,
+    "warnings": 0,
+    "errors": 0
+  },
+  "Lion": {
+    "nodes": 42,
+    "tracks": 292,
+    "checked": 180,
+    "worst": 6.988436059840453e-7,
+    "warnings": 0,
+    "errors": 0
+  },
+  "Tiger": {
+    "nodes": 41,
+    "tracks": 267,
+    "checked": 180,
+    "worst": 0.0000013361010010037866,
+    "warnings": 0,
+    "errors": 0
+  },
+  "Leopard": {
+    "nodes": 38,
+    "tracks": 334,
+    "checked": 180,
+    "worst": 8.403855232264057e-7,
+    "warnings": 0,
+    "errors": 0
+  },
+  "Wolf": {
+    "nodes": 40,
+    "tracks": 366,
+    "checked": 180,
+    "worst": 8.403855232264057e-7,
+    "warnings": 0,
+    "errors": 0
+  },
+  "Dog": {
+    "nodes": 40,
+    "tracks": 372,
+    "checked": 180,
+    "worst": 0.000001556417803361132,
+    "warnings": 0,
+    "errors": 0
+  },
+  "Cat": {
+    "nodes": 40,
+    "tracks": 373,
+    "checked": 180,
+    "worst": 8.403855232264057e-7,
+    "warnings": 0,
+    "errors": 0
+  },
+  "Mouse": {
+    "nodes": 38,
+    "tracks": 452,
+    "checked": 180,
+    "worst": 8.403855232264057e-7,
+    "warnings": 0,
+    "errors": 0
+  }
+}

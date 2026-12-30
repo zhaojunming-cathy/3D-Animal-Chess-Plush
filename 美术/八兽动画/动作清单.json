@@ -1,0 +1,1374 @@
+{
+  "fps": 60,
+  "unit": "m",
+  "up": "Y",
+  "forward": "+Z",
+  "origin": "centre bottom of base",
+  "metresPerSquare": 0.10800000000000001,
+  "pairOffsetX": {
+    "Elephant": 0.054000000000000006,
+    "Lion": 0.054000000000000006,
+    "Tiger": -0.054000000000000006,
+    "Leopard": -0.054000000000000006,
+    "Wolf": 0.054000000000000006,
+    "Dog": -0.054000000000000006,
+    "Cat": 0.054000000000000006,
+    "Mouse": -0.054000000000000006
+  },
+  "pairs": [
+    [
+      "Mouse",
+      "Elephant"
+    ],
+    [
+      "Tiger",
+      "Lion"
+    ],
+    [
+      "Leopard",
+      "Wolf"
+    ],
+    [
+      "Dog",
+      "Cat"
+    ]
+  ],
+  "roles": {
+    "Elephant": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Trumpet",
+        "zh": "长鼻喷水",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "长鼻碰爪",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "惊跳退场",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "hideAt": 1.79
+      },
+      {
+        "name": "Encounter",
+        "zh": "蓄力与回应",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ],
+    "Lion": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Roar",
+        "zh": "金鬃狮吼",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "默契击掌",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "吃子占格",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "rootDeltaX": -0.10800000000000001
+      },
+      {
+        "name": "Encounter",
+        "zh": "蓄力与回应",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ],
+    "Tiger": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Pounce",
+        "zh": "扑向蝴蝶",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "默契击掌",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "惊跳退场",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "hideAt": 1.79
+      },
+      {
+        "name": "Encounter",
+        "zh": "招手与受惊",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ],
+    "Leopard": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Stalk",
+        "zh": "追风低扑",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "默契击掌",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "吃子占格",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "rootDeltaX": 0.10800000000000001
+      },
+      {
+        "name": "Encounter",
+        "zh": "招手与受惊",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ],
+    "Wolf": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Howl",
+        "zh": "仰头长啸",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "默契击掌",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "惊跳退场",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "hideAt": 1.79
+      },
+      {
+        "name": "Encounter",
+        "zh": "蓄力与回应",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ],
+    "Dog": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Shake",
+        "zh": "摇头甩耳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "默契击掌",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "吃子占格",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "rootDeltaX": 0.10800000000000001
+      },
+      {
+        "name": "Encounter",
+        "zh": "招手与受惊",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ],
+    "Cat": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Beckon",
+        "zh": "招财挥爪",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "默契击掌",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "惊跳退场",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "hideAt": 1.79
+      },
+      {
+        "name": "Encounter",
+        "zh": "蓄力与回应",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ],
+    "Mouse": [
+      {
+        "name": "Idle",
+        "zh": "呼吸张望",
+        "duration": 8,
+        "loop": true
+      },
+      {
+        "name": "Select",
+        "zh": "抬头回应",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Pet",
+        "zh": "摸头蹭手",
+        "duration": 1.6,
+        "loop": false
+      },
+      {
+        "name": "Wave",
+        "zh": "挥爪招呼",
+        "duration": 1.65,
+        "loop": false
+      },
+      {
+        "name": "EarFlick",
+        "zh": "抖抖耳朵",
+        "duration": 1.1,
+        "loop": false
+      },
+      {
+        "name": "TailWag",
+        "zh": "回头摇尾",
+        "duration": 1.45,
+        "loop": false
+      },
+      {
+        "name": "Hatch",
+        "zh": "破壳探头",
+        "duration": 2.65,
+        "loop": false,
+        "events": {
+          "tap": 0.114,
+          "release": 0.446,
+          "emerge": 0.58,
+          "land": 1.466
+        }
+      },
+      {
+        "name": "Hop",
+        "zh": "原地跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopLeft",
+        "zh": "向左跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": -0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "HopRight",
+        "zh": "向右跳",
+        "duration": 1.8,
+        "loop": false,
+        "rootDeltaX": 0.10800000000000001,
+        "events": {
+          "takeoff": 0.222,
+          "land": 0.807
+        }
+      },
+      {
+        "name": "Celebrate",
+        "zh": "开心连跳",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "land": 0.835,
+          "second": 1.286
+        }
+      },
+      {
+        "name": "Startled",
+        "zh": "受惊弹起",
+        "duration": 1.9,
+        "loop": false
+      },
+      {
+        "name": "Sneeze",
+        "zh": "鼻尖发痒",
+        "duration": 2.1,
+        "loop": false,
+        "events": {
+          "sniff": 0.06,
+          "sneeze": 0.512,
+          "land": 0.884
+        }
+      },
+      {
+        "name": "Whirl",
+        "zh": "双叶旋风",
+        "duration": 2.4,
+        "loop": false,
+        "events": {
+          "accent": 0.799
+        }
+      },
+      {
+        "name": "HighFive",
+        "zh": "长鼻碰爪",
+        "duration": 3.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "contact": 1.336,
+          "land": 1.94
+        }
+      },
+      {
+        "name": "Chase",
+        "zh": "追逐蝴蝶",
+        "duration": 5.4,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "sneeze": 2.325,
+          "pounce": 3.066
+        }
+      },
+      {
+        "name": "Capture",
+        "zh": "吃子占格",
+        "duration": 3.8,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "roar": 0.777,
+          "startled": 1.041,
+          "vanish": 1.79,
+          "land": 2.24
+        },
+        "rootDeltaX": 0.10800000000000001
+      },
+      {
+        "name": "Encounter",
+        "zh": "招手与受惊",
+        "duration": 7,
+        "loop": false,
+        "pair": true,
+        "events": {
+          "freeze": 2.236,
+          "roar": 2.885,
+          "leap": 3.424
+        }
+      }
+    ]
+  }
+}

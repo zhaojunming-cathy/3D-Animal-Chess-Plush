@@ -1,0 +1,26 @@
+[
+  {
+    "match": "标准对轻松",
+    "played": 192,
+    "won": 137,
+    "drawn": 48,
+    "lost": 7,
+    "plies": 7141
+  },
+  {
+    "match": "高手对轻松",
+    "played": 192,
+    "won": 157,
+    "drawn": 31,
+    "lost": 4,
+    "plies": 6387
+  },
+  {
+    "match": "高手对标准",
+    "played": 192,
+    "won": 114,
+    "drawn": 68,
+    "lost": 10,
+    "plies": 8891
+  }
+]

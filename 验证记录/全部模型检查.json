@@ -1,0 +1,292 @@
+{
+  "美术/会动的八兽/cat.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 16
+  },
+  "美术/会动的八兽/dog.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 16
+  },
+  "美术/会动的八兽/elephant.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 13
+  },
+  "美术/会动的八兽/leopard.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 15
+  },
+  "美术/会动的八兽/lion.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 17
+  },
+  "美术/会动的八兽/mouse.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 15
+  },
+  "美术/会动的八兽/tiger.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 16
+  },
+  "美术/会动的八兽/wolf.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [],
+    "meshes": 16
+  },
+  "美术/八兽动画/Cat.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Beckon",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 16
+  },
+  "美术/八兽动画/Dog.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Shake",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 16
+  },
+  "美术/八兽动画/Elephant.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Trumpet",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 13
+  },
+  "美术/八兽动画/Leopard.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Stalk",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 15
+  },
+  "美术/八兽动画/Lion.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Roar",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 17
+  },
+  "美术/八兽动画/Mouse.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Whirl",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 15
+  },
+  "美术/八兽动画/Tiger.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Pounce",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 16
+  },
+  "美术/八兽动画/Wolf.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Idle",
+      "Select",
+      "Pet",
+      "Wave",
+      "EarFlick",
+      "TailWag",
+      "Hatch",
+      "Hop",
+      "HopLeft",
+      "HopRight",
+      "Celebrate",
+      "Startled",
+      "Sneeze",
+      "Howl",
+      "HighFive",
+      "Chase",
+      "Capture",
+      "Encounter"
+    ],
+    "meshes": 16
+  },
+  "美术/藏兽蛋/MountainBud.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Nudge",
+      "Hatch",
+      "HatchEarly",
+      "Nest"
+    ],
+    "meshes": 14
+  },
+  "美术/藏兽蛋/PineNut.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Nudge",
+      "Hatch",
+      "HatchEarly",
+      "Nest"
+    ],
+    "meshes": 12
+  },
+  "美术/藏兽蛋/RiverStone.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Nudge",
+      "Hatch",
+      "HatchEarly",
+      "Nest"
+    ],
+    "meshes": 13
+  },
+  "美术/搭档道具/Butterfly.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "clips": [
+      "Chase",
+      "ChaseLion"
+    ],
+    "meshes": 16
+  }
+}

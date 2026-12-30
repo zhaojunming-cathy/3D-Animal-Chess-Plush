@@ -1,0 +1,13 @@
+{
+  "engine": "firefox",
+  "input": "touch",
+  "build": "bb3af275722a0e5cdeb38f083d7e37435091cb0f1061a5ed851696f2d38fa086",
+  "flow": [
+    "明棋待机",
+    "双蛋孵化",
+    "狮虎交锋"
+  ],
+  "storageIsolated": true,
+  "requests": 1,
+  "download": true
+}

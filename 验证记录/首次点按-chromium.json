@@ -1,0 +1,27 @@
+{
+  "engine": "chromium",
+  "game": "bb3af275722a0e5cdeb38f083d7e37435091cb0f1061a5ed851696f2d38fa086",
+  "trials": [
+    {
+      "entry": "menu",
+      "presses": 1,
+      "clicks": 1,
+      "beds": 2,
+      "effects": 1
+    },
+    {
+      "entry": "lesson",
+      "presses": 1,
+      "clicks": 1,
+      "beds": 2,
+      "effects": 1
+    },
+    {
+      "entry": "grid",
+      "presses": 1,
+      "clicks": 1,
+      "beds": 2,
+      "effects": 1
+    }
+  ]
+}

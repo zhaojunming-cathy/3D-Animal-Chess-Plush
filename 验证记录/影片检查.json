@@ -1,0 +1,61 @@
+{
+  "棋谷奇遇-电脑实机": {
+    "file": "预览/棋谷奇遇-电脑实机.mp4",
+    "size": [
+      1280,
+      800
+    ],
+    "frames": 900,
+    "fps": 30,
+    "seconds": 30,
+    "rmsDb": -20.6,
+    "peakDb": -0.9,
+    "sha256": "a0e24b655f471a9a0e22fffeff73651d5c3f0b076c2599130d90958f85ed12a9",
+    "events": 54,
+    "transitions": 19
+  },
+  "棋谷奇遇-手机实机": {
+    "file": "预览/棋谷奇遇-手机实机.mp4",
+    "size": [
+      780,
+      1688
+    ],
+    "frames": 900,
+    "fps": 30,
+    "seconds": 30,
+    "rmsDb": -20.6,
+    "peakDb": -0.9,
+    "sha256": "a658fa4c941c224c59d53eccf8d3cf6ca73f8215047a4d6ce108c74a50974e6c",
+    "events": 54,
+    "transitions": 19
+  },
+  "八兽谱-八种绝招": {
+    "file": "预览/八兽谱-八种绝招.mp4",
+    "size": [
+      780,
+      1688
+    ],
+    "frames": 696,
+    "fps": 30,
+    "seconds": 23.2,
+    "rmsDb": -20.6,
+    "peakDb": -1,
+    "sha256": "d4d00230f8cf1a4971a1537a51c86bfb1485c204ebc2711fedfb4fb638fe69b0",
+    "events": 53,
+    "transitions": 8
+  },
+  "狮虎初遇-Blender实渲": {
+    "file": "预览/狮虎初遇-Blender实渲.mp4",
+    "size": [
+      1280,
+      720
+    ],
+    "frames": 210,
+    "fps": 30,
+    "seconds": 7,
+    "rmsDb": -20.6,
+    "peakDb": -1.9,
+    "sha256": "08984a1a4b2958465a8ca7ead12459dac1f4707916a84c39a181ae4f9f8ad5c2",
+    "events": 22
+  }
+}

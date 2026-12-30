@@ -1,0 +1,182 @@
+<style>
+#trial{color-scheme:light;font-size:16px;font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;position:fixed;inset:0;isolation:isolate;overflow:auto;z-index:2147483644;display:flex;align-items:center;justify-content:center;overscroll-behavior:none;color:#244a41;background:rgba(8,44,39,.63);backdrop-filter:blur(10px);padding:14px;padding:calc(14px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left));user-select:none;line-height:1.55}
+#trial [hidden]{display:none!important}
+#trial button,#trial select{cursor:pointer;min-height:44px;line-height:1.35;margin:0;border:0;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:650;border-radius:60px;background:#e7f0e8;color:#1b5b4d;padding:9px 16px;flex-shrink:0}
+#trial button:disabled{opacity:.6;cursor:progress}
+#trial .start{background:#196650;color:#fff8e5;box-shadow:0 3px #0e493a;flex:1}
+#trial button:focus-visible,#trial select:focus-visible{outline:3px solid #c17826;outline-offset:3px}
+#trial article{margin:auto;width:min(100%,465px);max-height:100%;overflow:auto;border-radius:26px;background:linear-gradient(135deg,#fffdf4,#f8eed9);padding:clamp(18px,5vw,30px);box-sizing:border-box;box-shadow:0 16px 50px #06292162;touch-action:pan-y}
+#trial .probeHeading{position:static;justify-content:flex-start;display:flex;align-items:center;gap:9px;font-weight:680;font-size:13px;color:#796135;letter-spacing:.12em}
+#trial .probeToken{position:static;display:flex;width:30px;height:30px;align-items:center;justify-content:center;background:#236c55;color:#fff5d5;border-radius:50%;box-shadow:0 0 0 2px #e1b169 inset}
+#trial svg{width:18px;height:18px;fill:currentColor}
+#trial h2{margin:10px 0 8px;line-height:1.35;font-size:clamp(22px,6vw,29px);font-weight:820;letter-spacing:.04em;color:#144d3e;font-family:"Songti SC","SimSun",serif}
+#trial p{font-size:15px;line-height:1.6;color:#3b554a;margin:0 0 15px}
+#trial footer{display:flex;gap:10px;margin:12px 0 3px}
+#trial small{display:block;font-size:12px;color:#5e685a;line-height:1.7}
+#trial table{margin:14px 0;width:100%;border-collapse:collapse;font-size:14px;line-height:1.4;font-variant-numeric:tabular-nums}
+#trial td,#trial th{padding:8px 1px;text-align:right;border-bottom:1px solid #c6beaa;color:#205445;white-space:nowrap;letter-spacing:0}
+#trial th{font-size:12px;color:#76542d}
+#trial td:first-child,#trial th:first-child{text-align:left}
+#trial td:nth-child(2){font-weight:750}
+#trial .small{font-size:13px}
+#trial.run{background:none;backdrop-filter:none;cursor:progress;touch-action:none;overflow:hidden}
+#trial.run article{display:none}
+#trial:not(.run) aside{display:none}
+#trial aside{position:absolute;right:max(11px,env(safe-area-inset-right));top:max(11px,env(safe-area-inset-top));border-radius:30px;display:flex;gap:7px;align-items:center;background:#153d35eb;color:white;padding-left:13px;box-shadow:0 2px 9px #21352d26;font-weight:550;font-size:13px}
+#trial aside button{border-radius:50%;width:44px;height:44px;padding:0;color:#ffedbd;background:transparent;font-size:22px}
+#trial code{font-variant-numeric:tabular-nums;color:#355343;font-size:11px}
+@media(max-width:354px){#trial td{font-size:12px}#trial button,#trial select{font-size:14px;padding:7px 12px}}
+</style>
+<section id="trial" aria-label="棋谷真机试跑">
+<article>
+<div class="probeHeading"><span class="probeToken"><svg aria-hidden="true"><use href="#leaf"></use></svg></span>棋谷奇遇 · 设备试跑</div>
+<section id="probeIntro">
+<h2>在这台设备上跑一局</h2>
+<p>约半分钟，依次展示十六子明棋、山芽蛋孵化和狮虎交锋。试跑会播放完整动画，请保持屏幕方向和前台状态。</p>
+<small>使用临时棋手。不会读写你的存档，也不会上传数据。可在演出中点右上角停止。</small>
+<footer><select id="probeQuality" aria-label="试跑画质"><option value="auto">自动画质</option><option value="low">流畅画质</option><option value="high">精致画质</option></select><button id="probeStart" class="start" disabled>准备棋盘中…</button></footer>
+</section>
+<section id="probeResult" hidden>
+<h2 id="probeTitle" aria-live="polite">本次试跑</h2>
+<p id="probeMeta" class="small"></p>
+<div id="probeData" hidden>
+<table><thead><tr><th>场景</th><th>帧/秒</th><th>慢帧间隔</th><th>超 0.1 秒</th></tr></thead><tbody id="probeRows"></tbody></table>
+<p id="probeTip"></p>
+<small>按游戏实际发起绘制的时间计算。慢帧间隔取第 95 百分位，越小越平稳。最后一列是超过 100 毫秒的次数。棋盘待机会主动限帧，动作镜头上限约 60 帧/秒。</small>
+</div>
+<footer><button id="probeRetry">再测一次</button><button id="probeFile" class="start" hidden>保存记录</button></footer>
+<code id="probeInfo"></code>
+</section>
+</article>
+<aside><span id="probePhase" aria-live="polite">铺开棋盘</span><button id="probeCancel" aria-label="停止试跑">×</button></aside>
+</section>
+<script>
+function probeMemory(){
+ const m=new Map()
+ return {setItem(k,v){m.set(String(k),String(v))},getItem(k){return m.get(String(k))??null},removeItem(k){m.delete(String(k))},clear(){m.clear()},key(i){return [...m.keys()][i]??null},get length(){return m.size}}
+}
+;(()=>{
+ 'use strict'
+ const $=id=>document.getElementById(id),root=$('trial'),app=$('app'),clock=()=>performance.now()
+ const digest='__BUILD__',reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches
+ let cancelled='',inProgress=false,done=false,result=null,points=[],readyMs=0,active=false
+ const sizes=()=>[$('board').width,$('board').height]
+ const showError=message=>{
+    if(done)return
+    done=true;active=false;inProgress=false;root.classList.remove('run')
+    $('probeIntro').hidden=true;$('probeResult').hidden=false
+    $('probeTitle').textContent='本次未完成'
+    $('probeMeta').textContent=message
+    $('probeInfo').textContent=digest.slice(0,12)
+    $('probeRetry').focus()
+ }
+ const pressed=el=>{if(!el||el.disabled)throw Error('无法进入下一个场景，请重试。');el.click()}
+ const go=sel=>pressed(document.querySelector(sel))
+ const option=key=>go('[data-do="option-'+key+'"]')
+ const wait=async(test,limit=90000)=>{
+    const t=clock()
+    while(!test()){
+       if(done||cancelled)throw Error(cancelled||'试跑已结束。')
+       if(clock()-t>limit)throw Error('画面等待超时，请换用流畅画质再试。')
+       await new Promise(resolve=>requestAnimationFrame(resolve))
+    }
+ }
+ const ms=async time=>{const start=clock();await wait(()=>clock()-start>=time)}
+ const fmt=v=>Math.round(v*10)/10
+ const phaseIs=(p,n)=>app.dataset.place==='play'&&+app.dataset.ply===n&&app.dataset.phase===p
+ const engine=window.WebGL2RenderingContext?.prototype
+ $('probeRetry').onclick=()=>location.reload()
+ $('probeCancel').onclick=()=>{cancelled='已停止。本次的帧率数据已丢弃。';showError(cancelled)}
+ $('probeFile').onclick=()=>{
+    if(!result)return
+    const uri=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'}))
+    const a=document.createElement('a')
+    a.download='棋谷试跑-'+result.quality+'-'+digest.slice(0,8)+'.json';a.href=uri
+    document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(uri),45000)
+ }
+ document.addEventListener('visibilitychange',()=>{
+    if(inProgress&&document.hidden){cancelled='试跑中离开了页面。为了避免后台限帧影响读数，请留在前台重新试跑。';showError(cancelled)}
+ })
+ window.addEventListener('resize',()=>{
+    if(inProgress&&(innerWidth>innerHeight)!==result.landscape){cancelled='本次切换了横竖屏。请在新的方向重新试跑。';showError(cancelled)}
+ })
+ document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&inProgress)$('probeCancel').click()
+    e.stopImmediatePropagation()
+ },true)
+ $('board').addEventListener('webglcontextlost',()=>showError('图形上下文丢失。恢复后请重新试跑。'))
+ if(!engine){showError('浏览器未提供 WebGL 2，请检查硬件加速设置。');return}
+ const clear=engine.clear,bind=engine.bindFramebuffer,targets=new WeakMap()
+ engine.bindFramebuffer=function(target,buffer){
+    if(target===this.FRAMEBUFFER||target===this.DRAW_FRAMEBUFFER)targets.set(this,buffer)
+    return bind.call(this,target,buffer)
+ }
+ // Count each canvas frame once, ignoring depth-only clears and extra render
+ // passes in the same animation frame. Never collect pixels, GPU name or UA.
+ engine.clear=function(mask){
+    if(active&&this.canvas.id==='board'&&!targets.get(this)&&(mask&this.COLOR_BUFFER_BIT)){
+       const now=document.timeline?.currentTime??clock()
+       if(!points.length||now>points[points.length-1])points.push(now)
+    }
+    return clear.call(this,mask)
+ }
+ const frameRecord=(label,groups)=>{
+    const gaps=groups.flatMap(group=>group.slice(1).map((v,i)=>v-group[i]))
+    if(gaps.length<2)throw Error('这次没有记录到足够多的绘制帧，请重新试跑。')
+    const duration=gaps.reduce((a,v)=>a+v,0),ordered=gaps.slice().sort((a,b)=>a-b)
+    const quantile=p=>fmt(ordered[Math.ceil(ordered.length*p)-1])
+    result.scenes.push({label,intervals:gaps.length,measuredMs:fmt(duration),perSecond:fmt(1000*gaps.length/duration),p50Ms:quantile(.5),p95Ms:quantile(.95),over100:gaps.filter(n=>n>100).length,buffer:sizes()})
+ }
+ const sample=async(test,limit)=>{
+   points=[];active=true
+   try{await wait(test,limit);return points}finally{active=false}
+ }
+ const stage=(index,label)=>{$('probePhase').textContent=index+' / 3　'+label}
+ const run=async()=>{
+    if(inProgress||done)return
+    const quality=$('probeQuality').value
+    result={game:digest,quality,reducedMotion:reduced,view:[innerWidth,innerHeight],landscape:innerWidth>innerHeight,pixelRatio:fmt(devicePixelRatio),readyMs,scenes:[]}
+    inProgress=true;root.classList.add('run')
+    stage(1,'明棋落座')
+    go('[data-go="settings"]');option('quality-'+quality);option('speed-1');option('drama-first');option('feature-true');pressed($('dismiss'))
+    go('[data-go="playmates"]');go('[data-do="play-pair"]')
+    await wait(()=>phaseIs('turn',0));await ms(450)
+    const since=clock()
+    frameRecord('明棋待机',[await sample(()=>clock()-since>3650)])
+    pressed($('toHome'));await wait(()=>app.dataset.place==='home')
+    stage(2,'山芽破壳')
+    go('[data-go="teach"]')
+    await wait(()=>phaseIs('turn',0));await ms(240)
+    go('[data-index="13"]')
+    await wait(()=>phaseIs('flip',0));const first=await sample(()=>!phaseIs('flip',0))
+    await wait(()=>phaseIs('flip',1));const second=await sample(()=>!phaseIs('flip',1))
+    frameRecord('双蛋孵化',[first,second])
+    await wait(()=>phaseIs('turn',2));stage(3,'狮虎交锋')
+    go('[data-index="13"]');await ms(170);go('[data-index="14"]')
+    await wait(()=>phaseIs('take',2))
+    frameRecord('狮虎交锋',[await sample(()=>!phaseIs('take',2))])
+    if(cancelled||done)return
+    inProgress=false;done=true
+    pressed($('toHome'))
+    engine.clear=clear;engine.bindFramebuffer=bind
+    root.classList.remove('run');$('probeIntro').hidden=true;$('probeResult').hidden=false
+    $('probeData').hidden=false;$('probeFile').hidden=false
+    $('probeTitle').textContent='试跑完成'
+    $('probeMeta').textContent=({low:'流畅',auto:'自动',high:'精致'}[quality])+'画质'+(reduced?'　·　系统减少动态效果已开':'')+'　·　'+result.view.join(' × ')+'　·　页面就绪 '+fmt(readyMs/1000)+' 秒'
+    for(const r of result.scenes){
+       const line=$('probeRows').insertRow()
+       for(const v of [r.label,r.perSecond,r.p95Ms+' ms',r.over100])line.insertCell().textContent=v
+    }
+    const slow=result.scenes.slice(1).some(r=>r.p95Ms>52||r.over100>1)
+    $('probeTip').textContent=slow?(quality==='low'?'有较长的绘制间隔，可在游戏中将动作特写设为「精简」。':'有较长的绘制间隔，可用「流畅」画质再测一次。'):'本次动作镜头较平稳。长时间游玩还需留意设备温度。'
+    $('probeInfo').textContent='版本指纹 '+digest.slice(0,12)
+    $('probeFile').focus()
+ }
+ $('probeStart').onclick=()=>run().catch(e=>showError(e.message))
+ wait(()=>app.dataset.ready==='yes'||$('wait').querySelector('b').textContent.includes('暂时'),120000).then(()=>{
+    if(app.dataset.ready!=='yes'){showError('当前浏览器无法打开三维棋盘，请检查 WebGL 2 支持或可用内存。');return}
+    readyMs=Math.round(clock())
+    $('probeStart').disabled=false;$('probeStart').textContent='开始试跑'
+ }).catch(e=>showError(e.message))
+})()
+</script>

@@ -1,0 +1,162 @@
+{
+  "elephant": {
+    "size": 1762796,
+    "errors": 0,
+    "warnings": 0,
+    "images": 2,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  },
+  "lion": {
+    "size": 2562000,
+    "errors": 0,
+    "warnings": 0,
+    "images": 3,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  },
+  "tiger": {
+    "size": 2697436,
+    "errors": 0,
+    "warnings": 0,
+    "images": 6,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  },
+  "leopard": {
+    "size": 2618736,
+    "errors": 0,
+    "warnings": 0,
+    "images": 2,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  },
+  "wolf": {
+    "size": 2533212,
+    "errors": 0,
+    "warnings": 0,
+    "images": 2,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  },
+  "dog": {
+    "size": 1736152,
+    "errors": 0,
+    "warnings": 0,
+    "images": 2,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  },
+  "cat": {
+    "size": 1776516,
+    "errors": 0,
+    "warnings": 0,
+    "images": 2,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  },
+  "mouse": {
+    "size": 2290144,
+    "errors": 0,
+    "warnings": 0,
+    "images": 2,
+    "facial": [
+      "Joy",
+      "Curious",
+      "Drowsy",
+      "Proud",
+      "Puff",
+      "Surprise",
+      "Fear",
+      "Upset",
+      "Roar",
+      "Blink",
+      "Laugh",
+      "Listen"
+    ]
+  }
+}

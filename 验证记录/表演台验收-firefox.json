@@ -1,0 +1,20 @@
+{
+  "engine": "firefox",
+  "widths": [
+    1360,
+    1080,
+    1024,
+    870,
+    844,
+    768,
+    720,
+    422,
+    390,
+    360,
+    320
+  ],
+  "clips": 8,
+  "values": 96,
+  "playable": true,
+  "controls": true
+}

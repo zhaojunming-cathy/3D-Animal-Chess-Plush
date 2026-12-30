@@ -1,0 +1,36 @@
+{
+  "models": 16,
+  "files": {
+    "美术/会动的八兽/cat.glb": "9af996b070d706f74ca6573b0910b7da9f6dd2e0393180a7615092bec2c94c23",
+    "美术/会动的八兽/dog.glb": "5354b801fc4951eff0d42559610f4854ba5e79a4dd18d1e5bd7ab8b5201ef726",
+    "美术/会动的八兽/elephant.glb": "279aa29515b6b920b8187b33828bff6d02055b6c6dcddd4b9d4108ac3a9b8860",
+    "美术/会动的八兽/leopard.glb": "e117049cfd9a44876dc41bc35c86b3a642b1ef72ec187da84540497c5b1007ec",
+    "美术/会动的八兽/lion.glb": "f06430d701a49182128569f9b48a62b5d6a9af2c968ad07cf19e8096be39356d",
+    "美术/会动的八兽/mouse.glb": "2534621ae6d47c3cfb77bdd8491b54aec9bec689826d35754b5d03cb079f72ea",
+    "美术/会动的八兽/tiger.glb": "7182ed5c9dc065ad90e3cd37232212379e203f51cd8da2aa273af6bacc330e1f",
+    "美术/会动的八兽/wolf.glb": "dfeae54a11899f2eddac3f60677c3679d8909d96034c155892ee11881b0bed2d",
+    "美术/八兽动画/Cat.glb": "f72b9be85bc29b76e721dc052c73948e81c32881321b391f3736b000591e6ddd",
+    "美术/八兽动画/Dog.glb": "f3e701e48ef9f4f45cdbc9388bcd18693962866e6bfcafd206019ee980a65be6",
+    "美术/八兽动画/Elephant.glb": "bc82ca097e5d101c7a15845aa818b84d7acb409a895a27377343003be66d19fd",
+    "美术/八兽动画/Leopard.glb": "7eda3cbc9bc116e8e181da08827a49820418124402d325a5cedeaffc44f40928",
+    "美术/八兽动画/Lion.glb": "ddab7f8802c3471c60b1d6a45489456c09d36d8691b714ebe68c9bdfb20633b9",
+    "美术/八兽动画/Mouse.glb": "15e89248fbc39e631c91b24cd02469cf56a11da273e08f3e810c507545d1a855",
+    "美术/八兽动画/Tiger.glb": "a2d1b2484317db83b45a10ef5def5cbfe2378e10e3cc6de991351207fe8ef239",
+    "美术/八兽动画/Wolf.glb": "c125b80020843d81c54cbe9830736c6d2e8490855d573f90b5bb25bf3bfb850c",
+    "美术/八兽动画/动作清单.json": "7da96811c9cb64ada2aaf72506fa2c5aac9283b76e657674194b014365380f57",
+    "源码/遇见.json": "232d670cc55cc4dc6dde374d9a4e0bdde5bd2f3eb5ed8b2539826b8768a93803",
+    "竹影木灵-棋谷奇遇.html": "bb3af275722a0e5cdeb38f083d7e37435091cb0f1061a5ed851696f2d38fa086",
+    "网页发行/app.webmanifest": "9718998fd4d5daedb07002a9d50b3e01e2819bd061b34e2197fffee62fb3b0fd",
+    "网页发行/index.html": "a5606c3e9aab8c58ee7679c240fcec360237ee72c77747f6744435026f02c05e",
+    "网页发行/offline.js": "154def9d2dbea2cdfd7dcbd7f84bb3a61ce27c94c8ccf3cae67a6ceef8ef5b84",
+    "网页发行/springs-560692b665becbbf.bin": "560692b665becbbf7ef3bc151060bded41f3ca7ad8cb7ef35f52283bc31ca9d9",
+    "网页发行/valley-ea9cd921dec7743.js": "d5064819512dd8674bdbd093b8655d82e934cfa804bb62d2e5fe2bd0e8c388c4"
+  },
+  "reports": [
+    "工程确认",
+    "回传摘要",
+    "全部模型检查",
+    "动作往返",
+    "原生工程检查"
+  ]
+}

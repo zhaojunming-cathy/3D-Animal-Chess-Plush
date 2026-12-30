@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#cbe2e2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="动物棋">
+<title>竹影木灵 · 棋谷奇遇</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23085445' width='64' height='64' rx='16'/%3E%3Cpath fill='%23ffe698' d='M32 49C0 26 12 10 31 26C55 7 63 35 32 49'/%3E%3C/svg%3E">
+<style>/*style*/</style>
+</head>
+<body>
+<svg id="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="leaf" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M15.4 24.6C7 24.4 2.3 20.3 1.6 12.2c9.6-.5 14 3.6 13.8 12.4ZM17.5 21.8C16.2 13.1 21.4 7.2 30 6.7c.8 8.4-4.1 14.1-12.5 15.1Z"/><path d="M16.6 28q-1.7-7.8 5.3-13.1m-5.1 10.5C13 21.8 11.4 21 8.9 19" stroke-width="1.8"/></symbol>
+  <symbol id="paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><ellipse cx="4" cy="10.3" rx="2.38" ry="3.31" transform="rotate(-21 4 10.3)"/><ellipse cx="9" cy="6.2" rx="2.47" ry="3.46" transform="rotate(-12 9 6.2)"/><ellipse cx="15.3" cy="6.2" rx="2.47" ry="3.46" transform="rotate(12 15.3 6.2)"/><ellipse cx="20.1" cy="10.3" rx="2.36" ry="3.31" transform="rotate(21 20.1 10.3)"/><path d="M12 20q-.9 0-3.2.93c-4.87 1.54-6.16-2.65-4-5.26S9.1 11 12.1 11s4.9 2.41 7.1 4.81.13 6.38-4.1 5.12Q13 20 12 20Z"/></g></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14M5.2 9q2-.5 4 .3m-4 3q2-.5 4 .3m5.7-3.4q2-.7 4-.2m-4 3.5q2-.7 4-.2"/></symbol>
+  <symbol id="music" viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3ZM16.6 8a5.8 5.8 0 0 1 0 8m2.7-11a9.5 9.5 0 0 1 0 14"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3Zm13.7.6 5 5m0-5-5 5"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M2 5h4m5 0h11M2 12h12m5 0h3M2 19h6m5 0h9"/><circle cx="8.5" cy="5" r="2.4"/><circle cx="16.5" cy="12" r="2.4"/><circle cx="10.5" cy="19" r="2.4"/></symbol>
+  <symbol id="undo" viewBox="0 0 24 24"><path d="m8 4-5 5 5 5M3 9h10c9 0 10 11 0 11H9" stroke-width="2.2"/></symbol>
+  <symbol id="bulb" viewBox="0 0 24 24"><path d="M8 16a7 7 0 1 1 8 0l-.6 1.4H8.6ZM10 21h4m-2-4V9m-3 1 3 2.5 3-2.5"/></symbol>
+  <symbol id="new" viewBox="0 0 24 24"><path d="M4.1 10a8.1 8.1 0 1 1 1 6.6M4.1 4.5V10h5.5" stroke-width="2"/><path d="m12 8 .9 2.9L16 12l-3.1 1-.9 3-1-3-3-1 3-1.1Z" stroke-width=".7" fill="currentColor"/></symbol>
+  <symbol id="scroll" viewBox="0 0 24 24"><path d="M7 4h12a2 2 0 0 1 2 2v2h-4m0 10V6c0-1 1-2 2-2M5 16V6a2 2 0 0 1 2-2m-2 16c-2 0-3-1-3-3.5h11c0 2.5 1.4 3.5 2 3.5H5Zm10 0c1.3 0 2-1 2-2M8 8.4h6M8 12h4"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" stroke-width="2.6"/></symbol>
+  <symbol id="swap" viewBox="0 0 24 24"><path d="M3 8h17m-5-5 5 5-5 5M21 16H4m5-5-5 5 5 5" stroke-width="2"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18" stroke-width="2.2"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="m10.2 5 1.5 5.4 5.6 2.1-5.6 2.1-1.5 5.4-1.6-5.4L3 12.5l5.6-2.1ZM18.5 2v5M16 4.5h5M19 16v5m-2.5-2.5h5"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5.2v10L12 22l-9-4.8v-10Zm0 20V12L3 7.2m9 4.8 9-4.8m-13.5-2.6L16.6 10"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 22V3m0 1c6-4 9 4 16 0l-3 5 3 4c-7 4-10-4-16 0M2 22h6"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z" fill="currentColor" stroke-width="1.1"/></symbol>
+  <symbol id="egg" viewBox="0 0 24 24"><path d="M9 4c4-5 11 4 11 11a8 8 0 0 1-16 0c0-4 2-8 5-11zm-4 8 4 2 3-4 4 3 3-2"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 3v18l14-9Z" fill="currentColor"/></symbol>
+  <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 7 0 0 1 16 0v2"/></symbol>
+  <symbol id="pair" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 4a4 4 0 0 1 0 7m2 3q4 1 4 7"/></symbol>
+  <symbol id="house" viewBox="0 0 24 24"><path d="m2 10.5 10-8 10 8M5 9v10q0 2 2 2h3v-6h4v6h3q2 0 2-2V9"/><path d="M15 5h4v4"/></symbol>
+  <symbol id="medal" viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="7"/><path d="m8 15-2 7 6-3 6 3-2-7M12 6v7M8.5 9.5h7"/></symbol>
+  <symbol id="day" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v5m10-5v5M3 10h18m-13 5 3 3 5-5"/></symbol>
+  <symbol id="palette" viewBox="0 0 24 24"><path d="M2 12A10 10 0 0 1 22 12Q22 16 17 16L14 16Q12 16 13 19Q14 22 11 22A10 10 0 0 1 2 12Z"/><g fill="currentColor" stroke="none"><circle cx="6.8" cy="13" r="1.5"/><circle cx="8" cy="8.5" r="1.5"/><circle cx="12.7" cy="6.7" r="1.5"/><circle cx="17.1" cy="10.1" r="1.5"/></g></symbol>
+  <symbol id="fold" viewBox="0 0 24 24"><path d="M4 10V5q0-1 1-1h5m4 0h5q1 0 1 1v5M4 14v5q0 1 1 1h5m4 0h5q1 0 1-1v-5"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M3 6.5h4l1.8-3h6.4l1.8 3h4a1.8 1.8 0 0 1 1.8 1.8V19a1.8 1.8 0 0 1-1.8 1.8H3A1.8 1.8 0 0 1 1.2 19V8.3A1.8 1.8 0 0 1 3 6.5Z"/><circle cx="12" cy="13.5" r="4.25"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+  <symbol id="rewind" viewBox="0 0 24 24"><path d="m12 5-7 7 7 7m7-14-7 7 7 7"/></symbol>
+  <symbol id="network" viewBox="0 0 24 24"><rect x="1.5" y="5" width="13" height="10" rx="2"/><rect x="16" y="9" width="6.5" height="12" rx="1.5"/><path d="M8 15v4m-4 0h8m6.9-1h.7"/></symbol>
+  <symbol id="rise" viewBox="0 0 24 24"><path d="m2 19 8-14 8 14H2zm11-9 3-4 6 13h-4M7 10l3 2 3-2"/></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="M4 12.8 10 18 20 6" stroke-width="2.6"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="m12 2 5 5m-10 0 5-5v13M5 11H3v8q0 2 2 2h14q2 0 2-2v-8h-2"/></symbol>
+</svg>
+<main id="app" aria-label="竹影木灵八兽动物棋">
+  <canvas id="board" width="480" height="768" aria-hidden="true"></canvas>
+  <div class="vignette"></div>
+  <div id="boardUI">
+    <div id="grid" role="group" aria-label="四乘四棋盘，从上往下四行，从左往右四列"></div>
+    <div id="counters" aria-hidden="true"></div>
+    <header>
+      <button id="toHome" aria-label="回到山谷" title="回到山谷"><h1><svg class="brand" viewBox="0 0 62 70" aria-hidden="true"><path fill="#fcdfb3" d="M4 42C4 26 18 10 31 10c14 0 27 17 27 32 0 16-11 25-27 25S4 57 4 42Z"/><circle fill="#eb9133" cx="32" cy="31" r="7"/><path fill="#638f8e" d="M16 53c21-5 26-23 42-8-1 12-10 22-16 18Z"/><path fill="#8fa760" d="M4 44c17-14 26 8 50 10-5 10-14 13-24 13C13 67 5 56 4 44Z"/><path fill="#628959" d="M31 14Q14 14 14 3q13-1 17 11M31 13Q34-1 46 0q0 12-15 13"/></svg>动物棋<small>山谷</small></h1><svg class="returnIcon"><use href="#house"/></svg></button>
+      <nav aria-label="对局设置">
+        <button class="round perspective" id="view" title="切换立体视角" aria-label="切换立体视角"><svg><use href="#cube"/></svg><span>视角</span></button>
+        <button class="round" id="help" title="玩法说明" aria-label="玩法说明"><svg><use href="#book"/></svg></button>
+        <button class="round" id="audio" title="音效" aria-label="音效"><svg><use href="#music"/></svg></button>
+        <button class="round" id="settings" title="动画和设置" aria-label="动画和设置"><svg><use href="#sliders"/></svg></button>
+      </nav>
+    </header>
+    <button class="player teal" id="north" aria-label="查看青方棋子">
+      <i class="avatar"></i><span class="card">
+      <span><b>青竹客</b><em id="tagNorth">电脑</em></span>
+      <span><svg><use href="#paw"/></svg>剩余 <strong>8</strong> / 8</span></span>
+    </button>
+    <div id="meta">
+      <button id="mode"></button>
+      <button id="logBtn" title="棋谱"></button>
+    </div>
+    <div id="status" aria-live="polite" aria-atomic="true">
+      <div><svg><use href="#leaf"/></svg><b id="turn">红方先手</b></div>
+      <span id="hintLine">翻一枚蛋，或选红方动物</span>
+    </div>
+    <button class="player red" id="south" aria-label="查看红方棋子">
+      <i class="avatar"></i><span class="card">
+      <span><b>小满</b><em id="tagSouth">我</em></span>
+      <span><svg><use href="#paw"/></svg>剩余 <strong>8</strong> / 8</span></span>
+    </button>
+    <nav class="tools" aria-label="下棋操作">
+      <button id="undoBtn"><svg><use href="#undo"/></svg>悔棋</button>
+      <button id="hintBtn"><svg><use href="#bulb"/></svg>提示</button>
+      <button id="albumBtn"><svg><use href="#paw"/></svg>八兽谱</button>
+      <button id="levelsBtn"><svg><use href="#flag"/></svg>闯关</button>
+      <button id="newBtn"><svg><use href="#new"/></svg>新局</button>
+    </nav>
+    <div id="teachHand" hidden aria-hidden="true"><svg><use href="#paw"/></svg></div>
+    <div id="lessonTools" hidden><button id="skipLesson">退出引导</button></div>
+    <div id="networkStatus" role="status" hidden></div>
+    <nav id="netBar" aria-label="房间操作" class="tools netTools" hidden>
+      <button id="roomBtn"><svg><use href="#network"/></svg>房间</button>
+      <button id="netLog"><svg><use href="#scroll"/></svg>棋谱</button>
+      <button id="exitRoom"><svg><use href="#house"/></svg>离开</button>
+    </nav>
+    <div id="review" hidden><button id="revPrev" class="round" aria-label="上一步"><svg><use href="#rewind"/></svg></button><button id="revPlay" class="round" aria-label="播放棋谱"><svg><use href="#play"/></svg></button><button id="revNext" class="round" aria-label="下一步"><svg><use href="#arrow"/></svg></button><button id="resume" class="action strong">回到对局</button></div>
+  </div>
+  <section id="village" hidden aria-label="游戏大厅"></section>
+  <section id="theatre" hidden aria-label="狮虎小剧场"></section>
+  <div id="cinema" hidden role="button" tabindex="0"><b>小鼠惊象</b><span>轻点跳过</span></div>
+  <section id="album" hidden aria-label="八兽谱">
+    <button id="duelPick" class="round" aria-label="选择对手试演吃子" title="选择对手试演吃子"><svg><use href="#pair"/></svg><span>对阵</span></button>
+    <button id="photoBtn" class="round" aria-label="拍一张木灵明信片" title="拍一张木灵明信片"><svg><use href="#camera"/></svg></button>
+    <button id="exitAlbum" class="round" aria-label="返回对局"><svg><use href="#close"/></svg></button>
+    <div class="animalName"><h2 id="species"></h2><p id="power"></p></div>
+    <div class="exhibit">
+      <p id="swipe" role="status">点耳朵、爪子或鼻尖，左右拖动看背面</p>
+      <div id="facesPicker" aria-label="木灵表情"><button id="emotionPrev" aria-label="上一个表情"><svg><use href="#arrow"/></svg></button><button id="emotion" aria-label="切换表情">自然</button><button id="emotionNext" aria-label="下一个表情"><svg><use href="#arrow"/></svg></button></div>
+      <div id="touches" aria-label="互动动作">
+        <button data-act="3">摸摸</button><button data-act="4">挥爪</button>
+        <button data-act="7">喷嚏</button><button data-act="8">庆祝</button>
+      </div>
+      <div class="actions">
+        <button class="action" id="birth" data-act="1"><svg><use href="#egg"/></svg>破壳</button>
+        <button class="action strong" id="stunt" data-act="2"><svg><use href="#play"/></svg>出招</button>
+      </div>
+      <div id="cast"></div>
+    </div>
+  </section>
+  <div id="announcement" role="status"></div>
+  <div id="wait" role="status">
+    <img id="vistaPlate" alt="" aria-hidden="true" src="@@garden@@">
+    <span class="gardenTitle">竹影木灵 · 棋谷奇遇</span>
+    <b>动物棋</b>
+    <div id="welcomeCast" aria-hidden="true"></div>
+    <div class="bambooBar" aria-hidden="true"><i></i></div>
+    <small>正在唤醒八兽</small>
+  </div>
+  <div id="safe"></div>
+</main>
+<dialog id="sheet" aria-labelledby="sheetTitle">
+  <div class="panel">
+    <div class="sheetHead"><svg><use href="#leaf"/></svg><h2 id="sheetTitle"></h2>
+      <button class="round" id="dismiss" aria-label="返回棋局"><svg><use href="#close"/></svg></button>
+    </div>
+    <div id="sheetBody"></div>
+  </div>
+</dialog>
+<noscript>请在浏览器里启用 JavaScript，再打开动物棋。</noscript>
+<script>/*bundle*/</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "id": "./",
+  "name": "竹影木灵 · 棋谷奇遇",
+  "short_name": "竹影木灵",
+  "lang": "zh-CN",
+  "description": "在山水木雕棋盘上敲蛋、孵化，带领八只小木灵对弈。可离线单机或同屏双人游玩。",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#184d40",
+  "background_color": "#e7f2e6",
+  "icons": [
+    {
+      "src": "leaf-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "leaf-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "valley-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "每日一局",
+      "url": "./?daily=1",
+      "description": "挑战每日残局"
+    },
+    {
+      "name": "小虎打招呼",
+      "url": "./?clip=1",
+      "description": "观看狮虎初遇"
+    },
+    {
+      "name": "八兽谱",
+      "url": "./?gallery=3",
+      "description": "摸摸木灵和试演对阵"
+    }
+  ]
+}

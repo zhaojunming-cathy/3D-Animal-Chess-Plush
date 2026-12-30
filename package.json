@@ -1,0 +1,50 @@
+{
+  "name": "zhuying-valley",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "竹影木灵 · 棋谷奇遇 | 3D 山间动物棋和八兽表演工坊",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node 源码/bundle.mjs",
+    "build:web": "node 源码/web.mjs",
+    "build:film": "node 源码/bundle.mjs --film",
+    "phone": "node 源码/phone.mjs",
+    "test": "node 工具/验收.mjs rules",
+    "test:ui": "npm run build:film && node 工具/验收.mjs interaction",
+    "test:network": "npm run build:web && npm run build:film && node 工具/验收.mjs network",
+    "test:release": "npm run build:web && npm run build:film && node 工具/验收.mjs",
+    "test:preview": "node 工具/预览验收.mjs && node 工具/表演台验收.mjs",
+    "test:movies": "node 工具/影片验收.mjs",
+    "stage": "node 工具/表演台.mjs",
+    "test:art": "node 工具/美术制作.mjs --check && node 工具/同步表情.mjs --test",
+    "test:packages": "node 工具/解包验收.mjs",
+    "test:balance": "node 工具/难度对弈.mjs",
+    "test:recovery": "node 工具/设备恢复.mjs",
+    "test:stress": "npm run build:film && node 工具/场景耐久.mjs",
+    "test:meter": "node 工具/试跑验收.mjs",
+    "device:build": "node 工具/真机试跑.mjs",
+    "device": "node 工具/真机试跑.mjs --serve",
+    "faces": "node 工具/同步表情.mjs",
+    "models": "node 工具/美术制作.mjs --rebuild",
+    "models:actions": "node 工具/美术制作.mjs --actions",
+    "models:stills": "node 工具/美术制作.mjs --stills",
+    "audio": "node 工具/处理声音.mjs",
+    "record": "npm run build:film && node 源码/record.mjs && node 源码/record.mjs --phone",
+    "record:album": "npm run build:film && node 源码/record.mjs --phone --album",
+    "record:movie": "node 工具/美术制作.mjs --render && npm run stage",
+    "stills": "npm run build:film && node 工具/实机剧照.mjs",
+    "pack:release": "python3 工具/交付.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "jsqr": "1.4.0",
+    "meshoptimizer": "0.22.0",
+    "playwright-core": "1.66.0",
+    "three": "0.181.2"
+  }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+ <defs>
+  <linearGradient id="sky" x2=".32" y2="1">
+   <stop stop-color="#65a581"/><stop offset=".54" stop-color="#2b715e"/><stop offset="1" stop-color="#14483e"/>
+  </linearGradient>
+  <radialGradient id="shell" cx=".38" cy=".25" r=".77">
+   <stop stop-color="#ffffe8"/><stop offset=".55" stop-color="#ffdfa7"/><stop offset="1" stop-color="#d29b64"/>
+  </radialGradient>
+  <linearGradient id="fern" x2=".42" y2=".81"><stop stop-color="#d1e57e"/><stop offset=".66" stop-color="#a4bb53"/><stop offset="1" stop-color="#789545"/></linearGradient>
+  <linearGradient id="sun" x2=".15" y2="1"><stop stop-color="#ffb842"/><stop offset="1" stop-color="#e47526"/></linearGradient>
+  <linearGradient id="river" x2=".22" y2="1"><stop stop-color="#72c7b4"/><stop offset="1" stop-color="#286e6a"/></linearGradient>
+  <path id="egg" d="M99 293C99 211 175 112 256 112S413 211 413 293C413 384 349 434 256 434S99 384 99 293Z"/>
+  <clipPath id="clip"><use href="#egg"/></clipPath>
+  <filter id="shade" color-interpolation-filters="sRGB" x="-30%" y="-20%" width="160%" height="160%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#2c301e" flood-opacity=".42"/></filter>
+  <g id="bud"><path d="M256 134Q181 140 170 73Q224 64 256 134M256 134Q275 54 345 68Q341 126 256 134" fill="url(#fern)"/><path d="M190 86Q218 102 250 132M324 80Q291 101 267 126" stroke="#738943" stroke-width="5" stroke-linecap="round" opacity=".78"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M-28 -28H540V540H-28Z"/>
+ <g fill="none" stroke="#d7f0bd" stroke-opacity=".15" stroke-width="2">
+  <circle cx="256" cy="256" r="219"/><circle cx="256" cy="256" r="226"/>
+  <path d="M0 362Q53 326 89 347M14 364Q48 345 89 354M441 177Q474 148 512 160M450 179Q478 159 506 168"/>
+ </g>
+ <path fill="#ffe7a9" d="m126 131 6 18 16 6-16 5-6 17-5-17-17-5 17-6zM397 110l5 12 12 4-12 4-5 14-4-14-13-4 13-4z" opacity=".92"/>
+ <g filter="url(#shade)">
+   <use href="#egg" fill="url(#shell)"/>
+   <g clip-path="url(#clip)">
+    <ellipse cx="228" cy="222" rx="107" ry="45" fill="#fff" opacity=".09" transform="rotate(-38 228 222)"/>
+    <circle fill="#ba6730" cx="256" cy="237" r="42"/>
+    <circle fill="url(#sun)" cx="256" cy="232" r="42"/>
+    <path d="M216 231A42 42 0 0 1 281 197" fill="none" stroke="#ffe594" stroke-width="5" stroke-linecap="round"/>
+    <path d="M109 367 Q251 365 303 308Q367 257 423 310L438 460H118Z" fill="url(#river)" stroke="#296b5f" stroke-width="3"/>
+    <path d="M275 328Q362 268 412 312" fill="none" stroke="#c3ead6" stroke-width="5" opacity=".61"/>
+    <path d="M85 319Q128 264 200 310T406 374L415 460H80Z" fill="#385b23"/>
+    <path d="M79 311Q133 260 200 304T402 368L413 460H77Z" fill="url(#fern)"/>
+    <path d="M103 297Q148 269 201 306T386 367" fill="none" stroke="#e3e889" stroke-width="6"/>
+    <path d="M167 373Q213 397 289 395" fill="none" stroke="#fff6bc" stroke-width="4" stroke-linecap="round" opacity=".28"/>
+   </g>
+   <use href="#egg" fill="none" stroke="#fff2bd" stroke-width="3.5"/>
+   <use href="#bud"/>
+ </g>
+</svg>

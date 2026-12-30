@@ -1,0 +1,1368 @@
+{
+  "purpose": "内容比对和改动记录。文件指纹仅表明内容一致，不能代替素材商用或再分发的授权证明。",
+  "previousProject": "竹影木灵-山间棋谷",
+  "unchanged": 66,
+  "mixes": 27,
+  "sounds": 69,
+  "files": [
+    {
+      "file": "素材/cat.glb",
+      "category": "木雕原型",
+      "sha256": "4bd87c0e728fcfcff25f2396992ccdbb2b50bafbf2f7d094558e21d56efd02ca",
+      "previous": "素材/cat.glb",
+      "sourceHash": "4bd87c0e728fcfcff25f2396992ccdbb2b50bafbf2f7d094558e21d56efd02ca",
+      "unchanged": true
+    },
+    {
+      "file": "素材/dog.glb",
+      "category": "木雕原型",
+      "sha256": "c06536d38a1d6ea32318c927be3905a242d1a6098a132bca30a05114d9c3e0d3",
+      "previous": "素材/dog.glb",
+      "sourceHash": "c06536d38a1d6ea32318c927be3905a242d1a6098a132bca30a05114d9c3e0d3",
+      "unchanged": true
+    },
+    {
+      "file": "素材/elephant.glb",
+      "category": "木雕原型",
+      "sha256": "281f9626d63b53dc719d831c2847f485cf8d4b0acd2f435e2e24490726c41c4d",
+      "previous": "素材/elephant.glb",
+      "sourceHash": "281f9626d63b53dc719d831c2847f485cf8d4b0acd2f435e2e24490726c41c4d",
+      "unchanged": true
+    },
+    {
+      "file": "素材/leopard.glb",
+      "category": "木雕原型",
+      "sha256": "c2aab83dca6c9816a91aceb2e3bf27b384872b85884f60f69eadcf4c42d46e07",
+      "previous": "素材/leopard.glb",
+      "sourceHash": "c2aab83dca6c9816a91aceb2e3bf27b384872b85884f60f69eadcf4c42d46e07",
+      "unchanged": true
+    },
+    {
+      "file": "素材/lion.glb",
+      "category": "木雕原型",
+      "sha256": "5fcba6448679d69b12dacc9d1e3421b1800ee8cf75d7aa1866c4578137843bc2",
+      "previous": "素材/lion.glb",
+      "sourceHash": "5fcba6448679d69b12dacc9d1e3421b1800ee8cf75d7aa1866c4578137843bc2",
+      "unchanged": true
+    },
+    {
+      "file": "素材/mouse.glb",
+      "category": "木雕原型",
+      "sha256": "71f96c54eb57bccc1ec0a25af7f9b32f8b4b9226bd6d5c65eb8bb01e7768a3c1",
+      "previous": "素材/mouse.glb",
+      "sourceHash": "71f96c54eb57bccc1ec0a25af7f9b32f8b4b9226bd6d5c65eb8bb01e7768a3c1",
+      "unchanged": true
+    },
+    {
+      "file": "素材/tiger.glb",
+      "category": "木雕原型",
+      "sha256": "cd8d2a7fce0680292a2c215a702975241616426959d233d8aee910a805fba9c2",
+      "previous": "素材/tiger.glb",
+      "sourceHash": "cd8d2a7fce0680292a2c215a702975241616426959d233d8aee910a805fba9c2",
+      "unchanged": true
+    },
+    {
+      "file": "素材/wolf.glb",
+      "category": "木雕原型",
+      "sha256": "a59beae7dc5b19f7bb9626aa48f9c79b0505bda82182208940887e0ce1bc1a5a",
+      "previous": "素材/wolf.glb",
+      "sourceHash": "a59beae7dc5b19f7bb9626aa48f9c79b0505bda82182208940887e0ce1bc1a5a",
+      "unchanged": true
+    },
+    {
+      "file": "素材/关节/cat.glb",
+      "category": "带关节的原型",
+      "sha256": "ebe366b6e76fd5248083d520aaec51753c0d994de8a565c10c1e85e6e9916467",
+      "previous": "素材/关节/cat.glb",
+      "sourceHash": "ebe366b6e76fd5248083d520aaec51753c0d994de8a565c10c1e85e6e9916467",
+      "unchanged": true
+    },
+    {
+      "file": "素材/关节/dog.glb",
+      "category": "带关节的原型",
+      "sha256": "a89cad89e06ebdcef3e2daac86e6657982d3f13fe72ec2d73100dfa496d20b53",
+      "previous": "素材/关节/dog.glb",
+      "sourceHash": "a89cad89e06ebdcef3e2daac86e6657982d3f13fe72ec2d73100dfa496d20b53",
+      "unchanged": true
+    },
+    {
+      "file": "素材/关节/elephant.glb",
+      "category": "带关节的原型",
+      "sha256": "ecd6cae30d58962d861fd6847e83f2f728386c5615ce87d29eee296cd9b04caa",
+      "previous": "素材/关节/elephant.glb",
+      "sourceHash": "ecd6cae30d58962d861fd6847e83f2f728386c5615ce87d29eee296cd9b04caa",
+      "unchanged": true
+    },
+    {
+      "file": "素材/关节/leopard.glb",
+      "category": "带关节的原型",
+      "sha256": "f137b90581ffc017411db448da7921c7d8a4ced14a70f94999fb775014f7f728",
+      "previous": "素材/关节/leopard.glb",
+      "sourceHash": "f137b90581ffc017411db448da7921c7d8a4ced14a70f94999fb775014f7f728",
+      "unchanged": true
+    },
+    {
+      "file": "素材/关节/mouse.glb",
+      "category": "带关节的原型",
+      "sha256": "7a86d812311d507f397388d39a973ab2e92529be70dd86b8dc003d9fc22afcd3",
+      "previous": "素材/关节/mouse.glb",
+      "sourceHash": "7a86d812311d507f397388d39a973ab2e92529be70dd86b8dc003d9fc22afcd3",
+      "unchanged": true
+    },
+    {
+      "file": "素材/关节/wolf.glb",
+      "category": "带关节的原型",
+      "sha256": "b257c3f7dacd5edf0c041abb2d94205fe285f65b11cb881bb18cbd7a440e2407",
+      "previous": "素材/关节/wolf.glb",
+      "sourceHash": "b257c3f7dacd5edf0c041abb2d94205fe285f65b11cb881bb18cbd7a440e2407",
+      "unchanged": true
+    },
+    {
+      "file": "素材/garden.jpg",
+      "category": "背景、头像与光照",
+      "sha256": "9a86d29a7c7c12ad16bfdc0b66c30d965aee25a385b92ed0913623a3e0b61ecf",
+      "previous": "素材/garden.jpg",
+      "sourceHash": "9a86d29a7c7c12ad16bfdc0b66c30d965aee25a385b92ed0913623a3e0b61ecf",
+      "unchanged": true
+    },
+    {
+      "file": "素材/lights.bin",
+      "category": "背景、头像与光照",
+      "sha256": "327a5b31ed064b1232991ba44f9a4c76054ad27bb67bded92360879e11c87038",
+      "previous": "素材/lights.bin",
+      "sourceHash": "327a5b31ed064b1232991ba44f9a4c76054ad27bb67bded92360879e11c87038",
+      "unchanged": true
+    },
+    {
+      "file": "素材/players.jpg",
+      "category": "背景、头像与光照",
+      "sha256": "3b25e6dd4b625524f750a37318ee76abb2225e02e8425964bf50e258f603210c",
+      "previous": "素材/players.jpg",
+      "sourceHash": "3b25e6dd4b625524f750a37318ee76abb2225e02e8425964bf50e258f603210c",
+      "unchanged": true
+    },
+    {
+      "file": "素材/pond.jpg",
+      "category": "背景、头像与光照",
+      "sha256": "9a86d29a7c7c12ad16bfdc0b66c30d965aee25a385b92ed0913623a3e0b61ecf",
+      "previous": "素材/pond.jpg",
+      "sourceHash": "9a86d29a7c7c12ad16bfdc0b66c30d965aee25a385b92ed0913623a3e0b61ecf",
+      "unchanged": true
+    },
+    {
+      "file": "素材/portrait.jpg",
+      "category": "背景、头像与光照",
+      "sha256": "9a86d29a7c7c12ad16bfdc0b66c30d965aee25a385b92ed0913623a3e0b61ecf",
+      "previous": "素材/portrait.jpg",
+      "sourceHash": "9a86d29a7c7c12ad16bfdc0b66c30d965aee25a385b92ed0913623a3e0b61ecf",
+      "unchanged": true
+    },
+    {
+      "file": "素材/portraits.png",
+      "category": "背景、头像与光照",
+      "sha256": "c65442fa66187bd2479ce9b45df06dff04ba755ad5b0c1288e7324e69beb7e72",
+      "previous": "素材/portraits.png",
+      "sourceHash": "c65442fa66187bd2479ce9b45df06dff04ba755ad5b0c1288e7324e69beb7e72",
+      "unchanged": true
+    },
+    {
+      "file": "素材/effect-0.mp3",
+      "category": "对局声音",
+      "sha256": "f317e5cddf34fd2b43e4a32aca8f202b0b9d85b1d08a26ae220ff47378b2b7c9",
+      "previous": "素材/effect-0.mp3",
+      "sourceHash": "f317e5cddf34fd2b43e4a32aca8f202b0b9d85b1d08a26ae220ff47378b2b7c9",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.62,
+        "peakDb": -10.78,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-1.mp3",
+      "category": "对局声音",
+      "sha256": "3d3bc885d10660d001b62926a25961f11c168b017af4f456c074c7f5256a68ab",
+      "previous": "素材/effect-1.mp3",
+      "sourceHash": "3d3bc885d10660d001b62926a25961f11c168b017af4f456c074c7f5256a68ab",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.26,
+        "peakDb": -9.58,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-2.mp3",
+      "category": "对局声音",
+      "sha256": "50714d586b31fadb86f478b2ed5fd1fac837c80b78e56c8953dbb318acffcde9",
+      "previous": "素材/effect-2.mp3",
+      "sourceHash": "50714d586b31fadb86f478b2ed5fd1fac837c80b78e56c8953dbb318acffcde9",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.26,
+        "peakDb": -8.53,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-3.mp3",
+      "category": "对局声音",
+      "sha256": "c4abad6440ee6e9f6cc446bf6a658ecbaa5abc6daa7a6bc80727c46906555c54",
+      "previous": "素材/effect-3.mp3",
+      "sourceHash": "c4abad6440ee6e9f6cc446bf6a658ecbaa5abc6daa7a6bc80727c46906555c54",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.26,
+        "peakDb": -8.64,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-4.mp3",
+      "category": "对局声音",
+      "sha256": "00bfd72d0dd39aee09b8c84235627965b5b899c48c8c5f3c9d86d77e675ddb5d",
+      "previous": "素材/effect-4.mp3",
+      "sourceHash": "00bfd72d0dd39aee09b8c84235627965b5b899c48c8c5f3c9d86d77e675ddb5d",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.593,
+        "peakDb": -9.09,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-5.mp3",
+      "category": "对局声音",
+      "sha256": "bdbe7d612b11e2aeef0246c832e9eec63cb39d693edc3bb47fb914aa293fe1b7",
+      "previous": "素材/effect-5.mp3",
+      "sourceHash": "bdbe7d612b11e2aeef0246c832e9eec63cb39d693edc3bb47fb914aa293fe1b7",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.728,
+        "peakDb": -6.27,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-6.mp3",
+      "category": "对局声音",
+      "sha256": "190ea10564e8760f81b8c2b77373254ff837aacca4cc316c5bdd66ad02e84290",
+      "previous": "素材/effect-6.mp3",
+      "sourceHash": "190ea10564e8760f81b8c2b77373254ff837aacca4cc316c5bdd66ad02e84290",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.728,
+        "peakDb": -8.01,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-7.mp3",
+      "category": "对局声音",
+      "sha256": "ead4586c0c3f8d4beca57a4d51f325f9fdaaa63134c54b2c222dfd5fa59dc10d",
+      "previous": "素材/effect-7.mp3",
+      "sourceHash": "ead4586c0c3f8d4beca57a4d51f325f9fdaaa63134c54b2c222dfd5fa59dc10d",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.36,
+        "peakDb": -7.57,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-8.mp3",
+      "category": "对局声音",
+      "sha256": "ebc380907d95ef28cf8d0e3b2548e9179b23686125ae4ffcb604c8b7c780570e",
+      "previous": "素材/effect-8.mp3",
+      "sourceHash": "ebc380907d95ef28cf8d0e3b2548e9179b23686125ae4ffcb604c8b7c780570e",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 3.02,
+        "peakDb": -7.95,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-9.mp3",
+      "category": "对局声音",
+      "sha256": "67e7b2ae757a8960224a2f7c86f66191aa591dab9fa4c7d2a567aa8d9d78c5dd",
+      "previous": "素材/effect-9.mp3",
+      "sourceHash": "67e7b2ae757a8960224a2f7c86f66191aa591dab9fa4c7d2a567aa8d9d78c5dd",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.244,
+        "peakDb": -13.98,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-10.mp3",
+      "category": "对局声音",
+      "sha256": "a17f0752a53bd24adb63c2e81a9bd9473ffa0c0de75f6cba6a6dd9dede2c9fce",
+      "previous": "素材/effect-10.mp3",
+      "sourceHash": "a17f0752a53bd24adb63c2e81a9bd9473ffa0c0de75f6cba6a6dd9dede2c9fce",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.275,
+        "peakDb": -17.98,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-11.mp3",
+      "category": "对局声音",
+      "sha256": "cf917828b1efd606c69e5ef1d3d72e98d32913e2d2572891ef8b23cad52d552b",
+      "previous": "素材/effect-11.mp3",
+      "sourceHash": "cf917828b1efd606c69e5ef1d3d72e98d32913e2d2572891ef8b23cad52d552b",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.54,
+        "peakDb": -11.6,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-12.mp3",
+      "category": "对局声音",
+      "sha256": "7b4ebc2f301f38ec825fc4f699d305098f4709e2b35fbe81907e967e0272dc97",
+      "previous": "素材/effect-12.mp3",
+      "sourceHash": "7b4ebc2f301f38ec825fc4f699d305098f4709e2b35fbe81907e967e0272dc97",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.48,
+        "peakDb": -14.49,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-13.mp3",
+      "category": "对局声音",
+      "sha256": "8495ec43b2275b17864746223fac02419b3db26255a3f83ade8a936f1b6a45eb",
+      "previous": "素材/effect-13.mp3",
+      "sourceHash": "8495ec43b2275b17864746223fac02419b3db26255a3f83ade8a936f1b6a45eb",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.34,
+        "peakDb": -8.49,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-14.mp3",
+      "category": "对局声音",
+      "sha256": "6bd47933fd7517b1de9c74b996d5e1c7f2f0fbca46b665413e0741b8e6ad5daa",
+      "previous": "素材/effect-14.mp3",
+      "sourceHash": "6bd47933fd7517b1de9c74b996d5e1c7f2f0fbca46b665413e0741b8e6ad5daa",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.34,
+        "peakDb": -8.78,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-15.mp3",
+      "category": "对局声音",
+      "sha256": "f243c8a37e766a3c4a91f118c88b9f1af2c55c753df12982d21cb34cba9fca6c",
+      "previous": "素材/effect-15.mp3",
+      "sourceHash": "f243c8a37e766a3c4a91f118c88b9f1af2c55c753df12982d21cb34cba9fca6c",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.34,
+        "peakDb": -9.22,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-16.mp3",
+      "category": "对局声音",
+      "sha256": "0a3c86c9fe881e748f90f1bd28ecb26f5bd7494471938f16ce94f758d94af9d9",
+      "previous": "素材/effect-16.mp3",
+      "sourceHash": "0a3c86c9fe881e748f90f1bd28ecb26f5bd7494471938f16ce94f758d94af9d9",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.34,
+        "peakDb": -9.2,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-17.mp3",
+      "category": "对局声音",
+      "sha256": "fbfe2b4034d6c77a1c85437ee5af520250f7389a7ea59ee83c63cd9e977162d8",
+      "previous": "素材/effect-17.mp3",
+      "sourceHash": "fbfe2b4034d6c77a1c85437ee5af520250f7389a7ea59ee83c63cd9e977162d8",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.34,
+        "peakDb": -9.09,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-18.mp3",
+      "category": "对局声音",
+      "sha256": "e7130a7f89307953b47f7e3f4a6a14f577a0e0c9b5a27cdb6e4ef1dca02a1d22",
+      "previous": "素材/effect-18.mp3",
+      "sourceHash": "e7130a7f89307953b47f7e3f4a6a14f577a0e0c9b5a27cdb6e4ef1dca02a1d22",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.712,
+        "peakDb": -7.63,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-19.mp3",
+      "category": "对局声音",
+      "sha256": "8d646f9b982ad4ba1b86994c35bb8349d1bc91092af1f4d4414a15de5237d164",
+      "previous": "素材/effect-19.mp3",
+      "sourceHash": "8d646f9b982ad4ba1b86994c35bb8349d1bc91092af1f4d4414a15de5237d164",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.712,
+        "peakDb": -7.64,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-20.mp3",
+      "category": "对局声音",
+      "sha256": "ab453db6eebeefc946493f25de2b6cd34f9b65992957f94066f3ddb826b3e388",
+      "previous": "素材/effect-20.mp3",
+      "sourceHash": "ab453db6eebeefc946493f25de2b6cd34f9b65992957f94066f3ddb826b3e388",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.712,
+        "peakDb": -6.94,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-21.mp3",
+      "category": "对局声音",
+      "sha256": "6a49161b7294be628ac08c66a08b2272faf4a070d11c66ec50e6d710a26f00e3",
+      "previous": "素材/effect-21.mp3",
+      "sourceHash": "6a49161b7294be628ac08c66a08b2272faf4a070d11c66ec50e6d710a26f00e3",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.712,
+        "peakDb": -7.64,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-22.mp3",
+      "category": "对局声音",
+      "sha256": "9a09fa57892d945e04a6fb98bba7e5854c1e3f2726c6e2fce197d1b4f724641b",
+      "previous": "素材/effect-22.mp3",
+      "sourceHash": "9a09fa57892d945e04a6fb98bba7e5854c1e3f2726c6e2fce197d1b4f724641b",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.712,
+        "peakDb": -8.36,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/effect-23.mp3",
+      "category": "对局声音",
+      "sha256": "4b94a7f753faeec855ac69e3c5d3106b12074bbe02a0d3d1d434c187a1ce5419",
+      "previous": "素材/effect-23.mp3",
+      "sourceHash": "4b94a7f753faeec855ac69e3c5d3106b12074bbe02a0d3d1d434c187a1ce5419",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 1.712,
+        "peakDb": -8.05,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/sneeze.wav",
+      "category": "互动声音",
+      "sha256": "0e5f410e1d07d8c8a06c8f88671af91e5e094d9eda5f7c2c45ce6cb59427dc95",
+      "previous": "素材/触碰/sneeze.wav",
+      "sourceHash": "0e5f410e1d07d8c8a06c8f88671af91e5e094d9eda5f7c2c45ce6cb59427dc95",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.297,
+        "peakDb": -4.46,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/inhale.wav",
+      "category": "互动声音",
+      "sha256": "76dd69b3ef5a79a66d2a150aa7e0cbf5e05f7d92bf69b41ec587af853909d0da",
+      "previous": "素材/触碰/inhale.wav",
+      "sourceHash": "76dd69b3ef5a79a66d2a150aa7e0cbf5e05f7d92bf69b41ec587af853909d0da",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.377,
+        "peakDb": -12.08,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/shimmer.wav",
+      "category": "互动声音",
+      "sha256": "1baf21dfd7a677dc5aa939d2f6d627942964ad02006ea60469c87709ff1f48c5",
+      "previous": "素材/触碰/shimmer.wav",
+      "sourceHash": "1baf21dfd7a677dc5aa939d2f6d627942964ad02006ea60469c87709ff1f48c5",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.922,
+        "peakDb": -13.85,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/wave.wav",
+      "category": "互动声音",
+      "sha256": "1cb1810a505d67ae0eae1740968e6527729f05982838a58eec85b10d1d3c8dfe",
+      "previous": "素材/触碰/wave.wav",
+      "sourceHash": "1cb1810a505d67ae0eae1740968e6527729f05982838a58eec85b10d1d3c8dfe",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.779,
+        "peakDb": -18.5,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/clap.wav",
+      "category": "互动声音",
+      "sha256": "e4d391c3f43e51a03c80ef626c3514a3a7cfd876319ee9c93f1ef097e94fe4ce",
+      "previous": "素材/触碰/clap.wav",
+      "sourceHash": "e4d391c3f43e51a03c80ef626c3514a3a7cfd876319ee9c93f1ef097e94fe4ce",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.224,
+        "peakDb": -2,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/whoa.wav",
+      "category": "互动声音",
+      "sha256": "15cd42b769f0f8e86ab42bcca102222597dda70a013eec008e583387fb84df52",
+      "previous": "素材/触碰/whoa.wav",
+      "sourceHash": "15cd42b769f0f8e86ab42bcca102222597dda70a013eec008e583387fb84df52",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.36,
+        "peakDb": -11.58,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/wind.wav",
+      "category": "互动声音",
+      "sha256": "ee4d87548b04eb01dfced297c43355f0de06e3fdde530ce759e821aacb56ae2d",
+      "previous": "素材/触碰/wind.wav",
+      "sourceHash": "ee4d87548b04eb01dfced297c43355f0de06e3fdde530ce759e821aacb56ae2d",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.609,
+        "peakDb": -8.71,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/pop.wav",
+      "category": "互动声音",
+      "sha256": "f0acc66ebdb9f7f717c5c9e50aed03bb8cefa0a11def80baf44b542249f5711b",
+      "previous": "素材/触碰/pop.wav",
+      "sourceHash": "f0acc66ebdb9f7f717c5c9e50aed03bb8cefa0a11def80baf44b542249f5711b",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.223,
+        "peakDb": -6.9,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/stars.wav",
+      "category": "互动声音",
+      "sha256": "c99830ef7846502ddd757f750f36a954dc46c48fa3e7a02ac3475644f3afb043",
+      "previous": "素材/触碰/stars.wav",
+      "sourceHash": "c99830ef7846502ddd757f750f36a954dc46c48fa3e7a02ac3475644f3afb043",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.922,
+        "peakDb": -13.4,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/jade.wav",
+      "category": "互动声音",
+      "sha256": "9da1dcfdadeefe542640152ae0b2ca20430fa83693158a30fe5a0a900846dad3",
+      "previous": "素材/触碰/jade.wav",
+      "sourceHash": "9da1dcfdadeefe542640152ae0b2ca20430fa83693158a30fe5a0a900846dad3",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.571,
+        "peakDb": -18.74,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/sniff.wav",
+      "category": "互动声音",
+      "sha256": "263d81ee24020cdeae78f2a803df994d08d46aabdb87e577cc5af15f9cc2ff08",
+      "previous": "素材/触碰/sniff.wav",
+      "sourceHash": "263d81ee24020cdeae78f2a803df994d08d46aabdb87e577cc5af15f9cc2ff08",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.143,
+        "peakDb": -11.98,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/crack.wav",
+      "category": "互动声音",
+      "sha256": "ccd662a2c4d6e804e8fc978a6e4fc7ca609aaa7716db8d9a9b73bd59622d8d50",
+      "previous": "素材/触碰/crack.wav",
+      "sourceHash": "ccd662a2c4d6e804e8fc978a6e4fc7ca609aaa7716db8d9a9b73bd59622d8d50",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.237,
+        "peakDb": -9.19,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/leap.wav",
+      "category": "互动声音",
+      "sha256": "cf410659c733afb745f58f869ca1ac1b8aeceda6015d99b5159e1136299432a7",
+      "previous": "素材/触碰/leap.wav",
+      "sourceHash": "cf410659c733afb745f58f869ca1ac1b8aeceda6015d99b5159e1136299432a7",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.28,
+        "peakDb": -10.24,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/landL.wav",
+      "category": "互动声音",
+      "sha256": "7d4529797376753c54a3a0a1232db2d4da8d148750f7bab071fd38b7369e885d",
+      "previous": "素材/触碰/landL.wav",
+      "sourceHash": "7d4529797376753c54a3a0a1232db2d4da8d148750f7bab071fd38b7369e885d",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.451,
+        "peakDb": -5.13,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/landT.wav",
+      "category": "互动声音",
+      "sha256": "c25dfbe7af2a2ca563ccc9516529f2bdd69e975350a8b8db233736f3c39b4485",
+      "previous": "素材/触碰/landT.wav",
+      "sourceHash": "c25dfbe7af2a2ca563ccc9516529f2bdd69e975350a8b8db233736f3c39b4485",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.451,
+        "peakDb": -4.4,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/roar.wav",
+      "category": "互动声音",
+      "sha256": "805f30001ee3990bfe70ab32a29d6f8fe75b9fe4adad1d28f4ec8acdc614ca45",
+      "previous": "素材/触碰/roar.wav",
+      "sourceHash": "805f30001ee3990bfe70ab32a29d6f8fe75b9fe4adad1d28f4ec8acdc614ca45",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.771,
+        "peakDb": -9.77,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/wing.wav",
+      "category": "互动声音",
+      "sha256": "c40f6855e07fe380f99b80259f1decbc920a12cf52b02ceab0573ad8248aaa20",
+      "previous": "素材/触碰/wing.wav",
+      "sourceHash": "c40f6855e07fe380f99b80259f1decbc920a12cf52b02ceab0573ad8248aaa20",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.326,
+        "peakDb": -21.75,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/触碰/drop.wav",
+      "category": "互动声音",
+      "sha256": "da27cfb2359e4ed1a1d8f6e69c6cb8dcf72c7ae21539437d26d4a5ff420292b0",
+      "previous": "素材/触碰/drop.wav",
+      "sourceHash": "da27cfb2359e4ed1a1d8f6e69c6cb8dcf72c7ae21539437d26d4a5ff420292b0",
+      "unchanged": true,
+      "measurement": {
+        "seconds": 0.185,
+        "peakDb": -9.09,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "美术/藏兽蛋/MountainBud.glb",
+      "category": "蛋和蝴蝶",
+      "sha256": "890f00d3b47bbb6a107733b5750dbf8666e4a89a8d6ec2d45e3b14d1758b06c8",
+      "previous": "动画/藏兽蛋/MountainBud.glb",
+      "sourceHash": "890f00d3b47bbb6a107733b5750dbf8666e4a89a8d6ec2d45e3b14d1758b06c8",
+      "unchanged": true
+    },
+    {
+      "file": "美术/藏兽蛋/PineNut.glb",
+      "category": "蛋和蝴蝶",
+      "sha256": "da1fa5613db2f28c8d172d45a816c9c272901d484fabcf703869bba2d0b662d0",
+      "previous": "动画/藏兽蛋/PineNut.glb",
+      "sourceHash": "da1fa5613db2f28c8d172d45a816c9c272901d484fabcf703869bba2d0b662d0",
+      "unchanged": true
+    },
+    {
+      "file": "美术/藏兽蛋/RiverStone.glb",
+      "category": "蛋和蝴蝶",
+      "sha256": "95b53004aca472b6b3725194630291f7ec93d82842555ee853f0a4f8280788b9",
+      "previous": "动画/藏兽蛋/RiverStone.glb",
+      "sourceHash": "95b53004aca472b6b3725194630291f7ec93d82842555ee853f0a4f8280788b9",
+      "unchanged": true
+    },
+    {
+      "file": "美术/搭档道具/Butterfly.glb",
+      "category": "蛋和蝴蝶",
+      "sha256": "c2011678daa92fd7aa84f83960ca2224693eb551e733bc6f6052fff6f5d98fa6",
+      "previous": "动画/搭档道具/Butterfly.glb",
+      "sourceHash": "c2011678daa92fd7aa84f83960ca2224693eb551e733bc6f6052fff6f5d98fa6",
+      "unchanged": true
+    },
+    {
+      "file": "美术/青岚溪谷.blend",
+      "category": "原沙盘另存，已整理内嵌贴图路径",
+      "sha256": "f3ef3b02542decab04f9c84223658d32249115b294e3a02c5a850355266f9378",
+      "previous": "沙盘/青岚溪谷.blend",
+      "sourceHash": "cce893a7226933fc43e9c15e168c168a8d89977249c0b268a0e578c398db14ca"
+    },
+    {
+      "file": "声音/原始/小兽.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "d4c97fca0e3d1aca301f757a7d1e62ce0741e77abf5f3a50c7e9a2ccba7d1929"
+    },
+    {
+      "file": "声音/原始/小狗.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "c03929d74078f4dad1ae765d7a4c8e17e54ad02f58dcd4a3c8884cbdd639e1a9"
+    },
+    {
+      "file": "声音/原始/小狼.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "0d76be5f4db38aadcc029be36e0985390404997249462b37bd3d3e827aa22dd8"
+    },
+    {
+      "file": "声音/原始/小猫.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "93b0696fe3c97c2548bcf046c9a58b80d187906be5b85310e7676a708a077fd3"
+    },
+    {
+      "file": "声音/原始/小象.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "a1c073ad2351e22faef3219339c376a12e2b0d06593ec93e0667fe52a979f69b"
+    },
+    {
+      "file": "声音/原始/晨光.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "e73825c2b993d8a6adabc5424c62393d02f24ad2abf52b0b1a173eb0adc85443"
+    },
+    {
+      "file": "声音/原始/木敲.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "cdd6df11e2e6e8ae355ebfb8a2f0bb36b3803550ce90ce597ea74435a3fe1cae"
+    },
+    {
+      "file": "声音/原始/松溪.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "e63ff5a80fa7151135f9a20fa953132d3b851e320f59f3cdebfde86e2dc15507"
+    },
+    {
+      "file": "声音/原始/溪谷对弈.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "bf7e7aef621f73fc32f0783ce24d6cfc9527cd353ed7e029d76dfa7219ca97fc"
+    },
+    {
+      "file": "声音/原始/狮吼.wav",
+      "category": "本次新增的音频原料",
+      "sha256": "17410cdc53027cb1ac2a13f89ac34c7569acf74fbf7da943c445f7df00b4d736"
+    },
+    {
+      "file": "声音/音效/knock.mp3",
+      "category": "游戏剪辑",
+      "sha256": "e34e8d08d7736e43ea481f6bd9ed153bacc05caf7e6c43904be9fae85be55385",
+      "origin": "声音/原始/木敲.wav",
+      "start": 0.526,
+      "end": 0.79,
+      "gainDb": 8,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "e34e8d08d7736e43ea481f6bd9ed153bacc05caf7e6c43904be9fae85be55385",
+      "measurement": {
+        "seconds": 0.264,
+        "peakDb": -7.59,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/answer.mp3",
+      "category": "游戏剪辑",
+      "sha256": "8493f0d5dc7a40064022478b0f8c5f2254451cc76fbbdf06f7a77fe53bdcc3bf",
+      "origin": "声音/原始/木敲.wav",
+      "start": 1.228,
+      "end": 1.626,
+      "gainDb": 12,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "8493f0d5dc7a40064022478b0f8c5f2254451cc76fbbdf06f7a77fe53bdcc3bf",
+      "measurement": {
+        "seconds": 0.398,
+        "peakDb": -10.14,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/paw.mp3",
+      "category": "游戏剪辑",
+      "sha256": "1e1a9f62f4bd4766fb498d54687b59c1f890fdb61362d4eb5bda908e86b425da",
+      "origin": "声音/原始/木敲.wav",
+      "start": 2.754,
+      "end": 3.104,
+      "gainDb": 31,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "1e1a9f62f4bd4766fb498d54687b59c1f890fdb61362d4eb5bda908e86b425da",
+      "measurement": {
+        "seconds": 0.35,
+        "peakDb": -10.15,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/lid.mp3",
+      "category": "游戏剪辑",
+      "sha256": "87a5518f47409cf81ca18d46bfaa5f33e0b188fb89e1de526c19001ee3b6b85a",
+      "origin": "声音/原始/木敲.wav",
+      "start": 4.493,
+      "end": 5.29,
+      "gainDb": 32,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "87a5518f47409cf81ca18d46bfaa5f33e0b188fb89e1de526c19001ee3b6b85a",
+      "measurement": {
+        "seconds": 0.797,
+        "peakDb": -16.12,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/clack.mp3",
+      "category": "游戏剪辑",
+      "sha256": "7f8daae14b1d9e0bad7b804b6c29aad417da5d3b6976b2c94bb7099498b4e259",
+      "origin": "声音/原始/木敲.wav",
+      "start": 5.664,
+      "end": 6.051,
+      "gainDb": 9,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "7f8daae14b1d9e0bad7b804b6c29aad417da5d3b6976b2c94bb7099498b4e259",
+      "measurement": {
+        "seconds": 0.387,
+        "peakDb": -10.89,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/chirp.mp3",
+      "category": "游戏剪辑",
+      "sha256": "7fe7735139884a9ff9dbc5e69835ce1c66f3780f3ca1334d2e10390099fc7fd0",
+      "origin": "声音/原始/小兽.wav",
+      "start": 0.043,
+      "end": 0.444,
+      "gainDb": 8,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "7fe7735139884a9ff9dbc5e69835ce1c66f3780f3ca1334d2e10390099fc7fd0",
+      "measurement": {
+        "seconds": 0.401,
+        "peakDb": -13.38,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/yawn.mp3",
+      "category": "游戏剪辑",
+      "sha256": "c8dd51bcceb1a17166b398d7ee0f984f06744ba6c22475dd617cc93631a71fb9",
+      "origin": "声音/原始/小兽.wav",
+      "start": 1.588,
+      "end": 2.99,
+      "gainDb": -2,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "c8dd51bcceb1a17166b398d7ee0f984f06744ba6c22475dd617cc93631a71fb9",
+      "measurement": {
+        "seconds": 1.402,
+        "peakDb": -12.99,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/bark.mp3",
+      "category": "游戏剪辑",
+      "sha256": "0593755b9f622106c5cbe5ba70382730fbbe6b42b1119337d907a8eb15e90b32",
+      "origin": "声音/原始/小兽.wav",
+      "start": 3.725,
+      "end": 4.483,
+      "gainDb": -7,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "0593755b9f622106c5cbe5ba70382730fbbe6b42b1119337d907a8eb15e90b32",
+      "measurement": {
+        "seconds": 0.758,
+        "peakDb": -12.88,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/breath.mp3",
+      "category": "游戏剪辑",
+      "sha256": "9b4cab182e0fab6924be49c719da268ea87225aafff79dbb2a48d680a6b7b813",
+      "origin": "声音/原始/小兽.wav",
+      "start": 5.11,
+      "end": 6,
+      "gainDb": 27,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "9b4cab182e0fab6924be49c719da268ea87225aafff79dbb2a48d680a6b7b813",
+      "measurement": {
+        "seconds": 0.89,
+        "peakDb": -20.82,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/purr.mp3",
+      "category": "游戏剪辑",
+      "sha256": "3b9beba5b3a50d2c7aef091cefb088b52a24017c3a1caefc9f473942a53ef886",
+      "origin": "声音/原始/小兽.wav",
+      "start": 7.193,
+      "end": 8.143,
+      "gainDb": -5,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "3b9beba5b3a50d2c7aef091cefb088b52a24017c3a1caefc9f473942a53ef886",
+      "measurement": {
+        "seconds": 0.95,
+        "peakDb": -9.17,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/yelp.mp3",
+      "category": "游戏剪辑",
+      "sha256": "067732ed2132b53b83ce4e04727bed7c9add539b202ba64e9b398e55b417010d",
+      "origin": "声音/原始/小兽.wav",
+      "start": 8.805,
+      "end": 9.238,
+      "gainDb": -3,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "067732ed2132b53b83ce4e04727bed7c9add539b202ba64e9b398e55b417010d",
+      "measurement": {
+        "seconds": 0.4335,
+        "peakDb": -14.81,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/bye.mp3",
+      "category": "游戏剪辑",
+      "sha256": "864c374cdf95633cfa2c8eca34e5d3e756ab2902ada62977fca189843d075801",
+      "origin": "声音/原始/小兽.wav",
+      "start": 9.812,
+      "end": 10.34,
+      "gainDb": 5,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "864c374cdf95633cfa2c8eca34e5d3e756ab2902ada62977fca189843d075801",
+      "measurement": {
+        "seconds": 0.528,
+        "peakDb": -14.26,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/bamboo.mp3",
+      "category": "游戏剪辑",
+      "sha256": "2e1eb6e46caac07bb6d46a9db240708c2b65adca5e7b2e0ea2083a74c3df2354",
+      "origin": "声音/原始/溪谷对弈.wav",
+      "start": 0,
+      "end": 96,
+      "gainDb": 8,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "2e1eb6e46caac07bb6d46a9db240708c2b65adca5e7b2e0ea2083a74c3df2354",
+      "measurement": {
+        "seconds": 96,
+        "peakDb": -4.18,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/brook.mp3",
+      "category": "游戏剪辑",
+      "sha256": "10af8e085aa64e805b762d35eb2116f5dd6579c57a4597f526633c2b88f41d63",
+      "origin": "声音/原始/松溪.wav",
+      "start": 0,
+      "end": 30,
+      "gainDb": 36,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "10af8e085aa64e805b762d35eb2116f5dd6579c57a4597f526633c2b88f41d63",
+      "measurement": {
+        "seconds": 30,
+        "peakDb": -14.8,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/arrival.mp3",
+      "category": "游戏剪辑",
+      "sha256": "ecc04c6f0268d13ceebf77790e2f1f78941ee2a63024273da762e7066086eae8",
+      "origin": "声音/原始/晨光.wav",
+      "start": 0,
+      "end": 30,
+      "gainDb": 3,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "ecc04c6f0268d13ceebf77790e2f1f78941ee2a63024273da762e7066086eae8",
+      "measurement": {
+        "seconds": 30,
+        "peakDb": -6.2,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/cubRoar.mp3",
+      "category": "游戏剪辑",
+      "sha256": "f09cf66694f9e87261c31722fcf3b9315efa10e516fb0ddeda3427a3914f46d2",
+      "origin": "声音/原始/狮吼.wav",
+      "start": 2.145,
+      "end": 3.273,
+      "gainDb": 0,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "f09cf66694f9e87261c31722fcf3b9315efa10e516fb0ddeda3427a3914f46d2",
+      "measurement": {
+        "seconds": 1.128,
+        "peakDb": -3.87,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/chuff.mp3",
+      "category": "游戏剪辑",
+      "sha256": "ab8d2da7363c86d0f897dde470d54443a14d36b77759ad1e5b58f937e7483bb2",
+      "origin": "声音/原始/狮吼.wav",
+      "start": 5.356,
+      "end": 5.982,
+      "gainDb": 2,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "ab8d2da7363c86d0f897dde470d54443a14d36b77759ad1e5b58f937e7483bb2",
+      "measurement": {
+        "seconds": 0.626,
+        "peakDb": -3.78,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/trumpet.mp3",
+      "category": "游戏剪辑",
+      "sha256": "e0fdbc4f481503010943e308e9c04efc2a27c0d14a2f8f69968ca806ea23c5f9",
+      "origin": "声音/原始/小象.wav",
+      "start": 0.395,
+      "end": 1.85,
+      "gainDb": -5,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "e0fdbc4f481503010943e308e9c04efc2a27c0d14a2f8f69968ca806ea23c5f9",
+      "measurement": {
+        "seconds": 1.455,
+        "peakDb": -6.08,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/toot.mp3",
+      "category": "游戏剪辑",
+      "sha256": "aea777d3454efb42f1d10382876431c040677a5a49f29badfdcc159dab33db26",
+      "origin": "声音/原始/小象.wav",
+      "start": 2.28,
+      "end": 3.187,
+      "gainDb": 2,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "aea777d3454efb42f1d10382876431c040677a5a49f29badfdcc159dab33db26",
+      "measurement": {
+        "seconds": 0.907,
+        "peakDb": -4.88,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/howl.mp3",
+      "category": "游戏剪辑",
+      "sha256": "f0dbdddaba6fbbf6ea19724cd6ca65f9a4f421b7797419983578865f61e7cdd0",
+      "origin": "声音/原始/小狼.wav",
+      "start": 0.24,
+      "end": 3.82,
+      "gainDb": 5,
+      "tempo": 1.86,
+      "recreated": true,
+      "copyHash": "f0dbdddaba6fbbf6ea19724cd6ca65f9a4f421b7797419983578865f61e7cdd0",
+      "measurement": {
+        "seconds": 1.9281875,
+        "peakDb": -10.23,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/howlFast.mp3",
+      "category": "游戏剪辑",
+      "sha256": "adcd430ea09caf2e2ee17f8e6273d91bba4b8f2d9b6c3c6109197743a7bc2a7d",
+      "origin": "声音/原始/小狼.wav",
+      "start": 0.41,
+      "end": 3.39,
+      "gainDb": 4,
+      "tempo": 2.65,
+      "recreated": true,
+      "copyHash": "adcd430ea09caf2e2ee17f8e6273d91bba4b8f2d9b6c3c6109197743a7bc2a7d",
+      "measurement": {
+        "seconds": 1.1290625,
+        "peakDb": -11.53,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/woof.mp3",
+      "category": "游戏剪辑",
+      "sha256": "c7c31ba62a8fee9450a7fc96dd99cfed9af76e1eda4ad2ede2244fd6c378dc52",
+      "origin": "声音/原始/小狗.wav",
+      "start": 0.14,
+      "end": 0.83,
+      "gainDb": 2,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "c7c31ba62a8fee9450a7fc96dd99cfed9af76e1eda4ad2ede2244fd6c378dc52",
+      "measurement": {
+        "seconds": 0.69,
+        "peakDb": -4.98,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/yip.mp3",
+      "category": "游戏剪辑",
+      "sha256": "ad705cfc26822f475e10e4d92358cc791c5c389b285ac25268ca2cedffa25d73",
+      "origin": "声音/原始/小狗.wav",
+      "start": 1.064,
+      "end": 1.413,
+      "gainDb": 2,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "ad705cfc26822f475e10e4d92358cc791c5c389b285ac25268ca2cedffa25d73",
+      "measurement": {
+        "seconds": 0.349,
+        "peakDb": -7.41,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/pup.mp3",
+      "category": "游戏剪辑",
+      "sha256": "31ba9dfc25d2c67a30ba7bc8058e9fc0418f65a47cfdad4bc4654fc72df3a362",
+      "origin": "声音/原始/小狗.wav",
+      "start": 2.303,
+      "end": 2.611,
+      "gainDb": 1,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "31ba9dfc25d2c67a30ba7bc8058e9fc0418f65a47cfdad4bc4654fc72df3a362",
+      "measurement": {
+        "seconds": 0.308,
+        "peakDb": -5.84,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/mew.mp3",
+      "category": "游戏剪辑",
+      "sha256": "0c20bfd94665a5505ef991460c8268ab9f7359a7011016ce372f18a59f8b1b3f",
+      "origin": "声音/原始/小猫.wav",
+      "start": 5.193,
+      "end": 5.91,
+      "gainDb": 2,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "0c20bfd94665a5505ef991460c8268ab9f7359a7011016ce372f18a59f8b1b3f",
+      "measurement": {
+        "seconds": 0.717,
+        "peakDb": -4.07,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/meow.mp3",
+      "category": "游戏剪辑",
+      "sha256": "dfb431433ec608999dcf11a0c1f83fabde73fc375cf44ce5d7c49014d8d058fd",
+      "origin": "声音/原始/小猫.wav",
+      "start": 12.293,
+      "end": 12.994,
+      "gainDb": 2,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "dfb431433ec608999dcf11a0c1f83fabde73fc375cf44ce5d7c49014d8d058fd",
+      "measurement": {
+        "seconds": 0.701,
+        "peakDb": -4.44,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "声音/音效/snort.mp3",
+      "category": "游戏剪辑",
+      "sha256": "52b98deb38f0680ebeb3ee79296c8b5abc0a41ff80de9f877a59fa16bd907a8c",
+      "origin": "声音/原始/小猫.wav",
+      "start": 1.031,
+      "end": 1.678,
+      "gainDb": 5,
+      "tempo": 1,
+      "recreated": true,
+      "copyHash": "52b98deb38f0680ebeb3ee79296c8b5abc0a41ff80de9f877a59fa16bd907a8c",
+      "measurement": {
+        "seconds": 0.647,
+        "peakDb": -5.06,
+        "format": "16000 Hz · mono · s16le"
+      }
+    },
+    {
+      "file": "素材/棋谷图标.svg",
+      "category": "应用图标源图",
+      "sha256": "f2e030a488f7b9d29867f13454add4ae246fe03040de7063424f1c8e49447fd8"
+    },
+    {
+      "file": "素材/灵眸.glb",
+      "category": "Blender 表情网格导出",
+      "sha256": "8fbd25039ba29e681ff32990c1163beccd3b8dc24b377ec0adf1dd012e977281"
+    },
+    {
+      "file": "美术/会动的八兽/cat.glb",
+      "category": "会动的八兽",
+      "sha256": "9af996b070d706f74ca6573b0910b7da9f6dd2e0393180a7615092bec2c94c23"
+    },
+    {
+      "file": "美术/会动的八兽/dog.glb",
+      "category": "会动的八兽",
+      "sha256": "5354b801fc4951eff0d42559610f4854ba5e79a4dd18d1e5bd7ab8b5201ef726"
+    },
+    {
+      "file": "美术/会动的八兽/elephant.glb",
+      "category": "会动的八兽",
+      "sha256": "279aa29515b6b920b8187b33828bff6d02055b6c6dcddd4b9d4108ac3a9b8860"
+    },
+    {
+      "file": "美术/会动的八兽/leopard.glb",
+      "category": "会动的八兽",
+      "sha256": "e117049cfd9a44876dc41bc35c86b3a642b1ef72ec187da84540497c5b1007ec"
+    },
+    {
+      "file": "美术/会动的八兽/lion.glb",
+      "category": "会动的八兽",
+      "sha256": "f06430d701a49182128569f9b48a62b5d6a9af2c968ad07cf19e8096be39356d"
+    },
+    {
+      "file": "美术/会动的八兽/mouse.glb",
+      "category": "会动的八兽",
+      "sha256": "2534621ae6d47c3cfb77bdd8491b54aec9bec689826d35754b5d03cb079f72ea"
+    },
+    {
+      "file": "美术/会动的八兽/tiger.glb",
+      "category": "会动的八兽",
+      "sha256": "7182ed5c9dc065ad90e3cd37232212379e203f51cd8da2aa273af6bacc330e1f"
+    },
+    {
+      "file": "美术/会动的八兽/wolf.glb",
+      "category": "会动的八兽",
+      "sha256": "dfeae54a11899f2eddac3f60677c3679d8909d96034c155892ee11881b0bed2d"
+    },
+    {
+      "file": "美术/八兽动画/Cat.glb",
+      "category": "八兽动画",
+      "sha256": "f72b9be85bc29b76e721dc052c73948e81c32881321b391f3736b000591e6ddd"
+    },
+    {
+      "file": "美术/八兽动画/Dog.glb",
+      "category": "八兽动画",
+      "sha256": "f3e701e48ef9f4f45cdbc9388bcd18693962866e6bfcafd206019ee980a65be6"
+    },
+    {
+      "file": "美术/八兽动画/Elephant.glb",
+      "category": "八兽动画",
+      "sha256": "bc82ca097e5d101c7a15845aa818b84d7acb409a895a27377343003be66d19fd"
+    },
+    {
+      "file": "美术/八兽动画/Leopard.glb",
+      "category": "八兽动画",
+      "sha256": "7eda3cbc9bc116e8e181da08827a49820418124402d325a5cedeaffc44f40928"
+    },
+    {
+      "file": "美术/八兽动画/Lion.glb",
+      "category": "八兽动画",
+      "sha256": "ddab7f8802c3471c60b1d6a45489456c09d36d8691b714ebe68c9bdfb20633b9"
+    },
+    {
+      "file": "美术/八兽动画/Mouse.glb",
+      "category": "八兽动画",
+      "sha256": "15e89248fbc39e631c91b24cd02469cf56a11da273e08f3e810c507545d1a855"
+    },
+    {
+      "file": "美术/八兽动画/Tiger.glb",
+      "category": "八兽动画",
+      "sha256": "a2d1b2484317db83b45a10ef5def5cbfe2378e10e3cc6de991351207fe8ef239"
+    },
+    {
+      "file": "美术/八兽动画/Wolf.glb",
+      "category": "八兽动画",
+      "sha256": "c125b80020843d81c54cbe9830736c6d2e8490855d573f90b5bb25bf3bfb850c"
+    },
+    {
+      "file": "美术/八兽动作室.blend",
+      "category": "本次建立的表情、动作或演出工程",
+      "sha256": "058ec66c26965a8419bcfe23e605ae9fcc0fa791a639c5929579b305247a03d0"
+    },
+    {
+      "file": "美术/八兽表情工坊.blend",
+      "category": "本次建立的表情、动作或演出工程",
+      "sha256": "0131f3b938d040c76549c31bfdbd5657da4218da4e9e88c11dd2164fa83c1f92"
+    },
+    {
+      "file": "美术/狮虎初遇.blend",
+      "category": "本次建立的表情、动作或演出工程",
+      "sha256": "17894b316587f12e92829db91a4458a71f4306bc9b92939bc44e2eeb66035bb3"
+    }
+  ]
+}

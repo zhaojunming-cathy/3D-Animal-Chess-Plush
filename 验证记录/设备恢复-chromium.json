@@ -1,0 +1,11 @@
+{
+  "engine": "chromium",
+  "items": [
+    "Rotated twice, touch input and reduced motion, storage enabled",
+    "Restored production WebGL context, exact saved board and side",
+    "Touch accepted after recovery without script errors",
+    "Rotated twice, touch input and reduced motion, storage disabled",
+    "Continued in memory after storage denial",
+    "Touch accepted after recovery without script errors"
+  ]
+}

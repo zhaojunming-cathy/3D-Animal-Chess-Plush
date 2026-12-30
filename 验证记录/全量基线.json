@@ -1,0 +1,395 @@
+[
+  {
+    "group": "rules",
+    "label": "规则与关卡",
+    "engine": "chromium",
+    "source": "源码/test-rules.mjs",
+    "args": [
+      "--solve"
+    ],
+    "time": "2026-12-30T16:17:58.713Z",
+    "passed": true,
+    "seconds": 10.029
+  },
+  {
+    "group": "rules",
+    "label": "每日与存档",
+    "engine": "chromium",
+    "source": "工具/规则与存档.mjs",
+    "args": [],
+    "time": "2026-12-30T16:18:08.743Z",
+    "passed": true,
+    "seconds": 17.529
+  },
+  {
+    "group": "rules",
+    "label": "击掌对齐",
+    "engine": "chromium",
+    "source": "工具/击掌实测.mjs",
+    "args": [
+      "--verify"
+    ],
+    "time": "2026-12-30T16:18:26.273Z",
+    "passed": true,
+    "seconds": 2.155
+  },
+  {
+    "group": "rules",
+    "label": "三星路线",
+    "engine": "chromium",
+    "source": "源码/guide.mjs",
+    "args": [],
+    "time": "2026-12-30T16:18:28.428Z",
+    "passed": true,
+    "seconds": 0.214
+  },
+  {
+    "group": "art",
+    "label": "角色预览编译",
+    "engine": "chromium",
+    "source": "源码/bundle.mjs",
+    "args": [
+      "--lineup"
+    ],
+    "time": "2026-12-30T16:18:28.643Z",
+    "passed": true,
+    "seconds": 1.791
+  },
+  {
+    "group": "art",
+    "label": "表情与网格",
+    "engine": "chromium",
+    "source": "工具/验面.mjs",
+    "args": [],
+    "time": "2026-12-30T16:18:30.434Z",
+    "passed": true,
+    "seconds": 12.991
+  },
+  {
+    "group": "interaction",
+    "label": "棋盘落点",
+    "engine": "chromium",
+    "source": "源码/input-test.mjs",
+    "args": [],
+    "time": "2026-12-30T16:18:43.426Z",
+    "passed": true,
+    "seconds": 24.286,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "动物操作",
+    "engine": "chromium",
+    "source": "源码/test-cast.mjs",
+    "args": [],
+    "time": "2026-12-30T16:19:07.793Z",
+    "passed": true,
+    "seconds": 58.102,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "通关",
+    "engine": "chromium",
+    "source": "源码/test-game.mjs",
+    "args": [],
+    "time": "2026-12-30T16:20:06.034Z",
+    "passed": true,
+    "seconds": 53.426,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "大厅",
+    "engine": "chromium",
+    "source": "工具/大厅.mjs",
+    "args": [],
+    "time": "2026-12-30T16:20:59.543Z",
+    "passed": true,
+    "seconds": 25.933,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "功能",
+    "engine": "chromium",
+    "source": "工具/玩法检查.mjs",
+    "args": [],
+    "time": "2026-12-30T16:21:25.565Z",
+    "passed": true,
+    "seconds": 20.849,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "外观",
+    "engine": "chromium",
+    "source": "工具/外观.mjs",
+    "args": [],
+    "time": "2026-12-30T16:21:46.493Z",
+    "passed": true,
+    "seconds": 35.642,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "对阵",
+    "engine": "chromium",
+    "source": "工具/对阵检查.mjs",
+    "args": [],
+    "time": "2026-12-30T16:22:22.235Z",
+    "passed": true,
+    "seconds": 44.888,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "绘制统计",
+    "engine": "chromium",
+    "source": "工具/溪谷检查.mjs",
+    "args": [],
+    "time": "2026-12-30T16:23:07.197Z",
+    "passed": true,
+    "seconds": 15.76,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "interaction",
+    "label": "照片",
+    "engine": "chromium",
+    "source": "工具/明信片.mjs",
+    "args": [],
+    "time": "2026-12-30T16:23:23.031Z",
+    "passed": true,
+    "seconds": 19.143,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "network",
+    "label": "二维码",
+    "engine": "chromium",
+    "source": "源码/test-phone.mjs",
+    "args": [],
+    "time": "2026-12-30T16:23:42.246Z",
+    "passed": true,
+    "seconds": 20.152,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "network",
+    "label": "双客户端",
+    "engine": "chromium",
+    "source": "工具/联机实测.mjs",
+    "args": [
+      "--full"
+    ],
+    "time": "2026-12-30T16:24:02.482Z",
+    "passed": true,
+    "seconds": 39.23,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "network",
+    "label": "离线",
+    "engine": "chromium",
+    "source": "工具/离线验收.mjs",
+    "args": [],
+    "time": "2026-12-30T16:24:41.784Z",
+    "passed": true,
+    "seconds": 25.535,
+    "bundle": "916670cd42d79885d41b4fd197fd2a1a6875f4c76f79732462ab01483a4c008f"
+  },
+  {
+    "group": "network",
+    "label": "网页下载",
+    "engine": "chromium",
+    "source": "工具/数据流实测.mjs",
+    "args": [],
+    "time": "2026-12-30T16:25:07.399Z",
+    "passed": true,
+    "seconds": 27.691,
+    "bundle": "916670cd42d79885d41b4fd197fd2a1a6875f4c76f79732462ab01483a4c008f"
+  },
+  {
+    "group": "shipping",
+    "label": "完整游戏",
+    "engine": "chromium",
+    "source": "源码/playtest.mjs",
+    "args": [],
+    "time": "2026-12-30T16:25:35.180Z",
+    "passed": true,
+    "seconds": 44.09,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "完整游戏",
+    "engine": "webkit",
+    "source": "源码/playtest.mjs",
+    "args": [],
+    "time": "2026-12-30T16:26:19.343Z",
+    "passed": true,
+    "seconds": 46.5,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "完整游戏",
+    "engine": "firefox",
+    "source": "源码/playtest.mjs",
+    "args": [],
+    "time": "2026-12-30T16:27:05.957Z",
+    "passed": true,
+    "seconds": 54.748,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "电脑对手",
+    "engine": "chromium",
+    "source": "工具/对手实测.mjs",
+    "args": [],
+    "time": "2026-12-30T16:28:00.783Z",
+    "passed": true,
+    "seconds": 49.814,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "电脑对手",
+    "engine": "webkit",
+    "source": "工具/对手实测.mjs",
+    "args": [],
+    "time": "2026-12-30T16:28:50.684Z",
+    "passed": true,
+    "seconds": 33.114,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "电脑对手",
+    "engine": "firefox",
+    "source": "工具/对手实测.mjs",
+    "args": [],
+    "time": "2026-12-30T16:29:23.880Z",
+    "passed": true,
+    "seconds": 34.948,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "照片下载",
+    "engine": "chromium",
+    "source": "工具/明信片.mjs",
+    "args": [
+      "--production"
+    ],
+    "time": "2026-12-30T16:29:58.913Z",
+    "passed": true,
+    "seconds": 21.489,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "照片下载",
+    "engine": "webkit",
+    "source": "工具/明信片.mjs",
+    "args": [
+      "--production"
+    ],
+    "time": "2026-12-30T16:30:20.564Z",
+    "passed": true,
+    "seconds": 20.463,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "照片下载",
+    "engine": "firefox",
+    "source": "工具/明信片.mjs",
+    "args": [
+      "--production"
+    ],
+    "time": "2026-12-30T16:30:41.230Z",
+    "passed": true,
+    "seconds": 23.152,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "导出导入",
+    "engine": "chromium",
+    "source": "工具/迁移存档.mjs",
+    "args": [],
+    "time": "2026-12-30T16:31:04.507Z",
+    "passed": true,
+    "seconds": 58.13,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "导出导入",
+    "engine": "webkit",
+    "source": "工具/迁移存档.mjs",
+    "args": [],
+    "time": "2026-12-30T16:32:02.732Z",
+    "passed": true,
+    "seconds": 59.208,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "shipping",
+    "label": "导出导入",
+    "engine": "firefox",
+    "source": "工具/迁移存档.mjs",
+    "args": [],
+    "time": "2026-12-30T16:33:02.022Z",
+    "passed": true,
+    "seconds": 88.054,
+    "bundle": "1231eda1951f6e4ffd41907bb5e6960da97c700d874aeeff4abcf59132d4c7a8"
+  },
+  {
+    "group": "wide",
+    "label": "多引擎落点",
+    "engine": "webkit",
+    "source": "源码/input-test.mjs",
+    "args": [],
+    "time": "2026-12-30T16:34:30.189Z",
+    "passed": true,
+    "seconds": 34.963,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "wide",
+    "label": "多引擎落点",
+    "engine": "firefox",
+    "source": "源码/input-test.mjs",
+    "args": [],
+    "time": "2026-12-30T16:35:05.332Z",
+    "passed": true,
+    "seconds": 60.668,
+    "bundle": "6e3d4e6156307d48c9b7bad75922ee40f1f0225a5e0fa0b1a530cc201bd9bfae"
+  },
+  {
+    "group": "wide",
+    "label": "网页下载",
+    "engine": "webkit",
+    "source": "工具/数据流实测.mjs",
+    "args": [],
+    "time": "2026-12-30T16:36:06.111Z",
+    "passed": true,
+    "seconds": 27.153,
+    "bundle": "916670cd42d79885d41b4fd197fd2a1a6875f4c76f79732462ab01483a4c008f"
+  },
+  {
+    "group": "wide",
+    "label": "网页下载",
+    "engine": "firefox",
+    "source": "工具/数据流实测.mjs",
+    "args": [],
+    "time": "2026-12-30T16:36:33.405Z",
+    "passed": true,
+    "seconds": 34.302,
+    "bundle": "916670cd42d79885d41b4fd197fd2a1a6875f4c76f79732462ab01483a4c008f"
+  }
+]

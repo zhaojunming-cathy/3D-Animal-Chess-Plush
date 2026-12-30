@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+检查/
+交付/
+预览/手机扫码.png
+预览/手机扫码.gif
+预览/扫码管理.html
+*.blend[0-9]*
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*

@@ -1,0 +1,12 @@
+{
+  "engine": "webkit",
+  "game": "bb3af275722a0e5cdeb38f083d7e37435091cb0f1061a5ed851696f2d38fa086",
+  "items": [
+    "Rotated twice, touch input and reduced motion, storage enabled",
+    "Restored production WebGL context, exact saved board and side",
+    "Touch accepted after recovery without script errors",
+    "Rotated twice, touch input and reduced motion, storage disabled",
+    "Continued in memory after storage denial",
+    "Touch accepted after recovery without script errors"
+  ]
+}

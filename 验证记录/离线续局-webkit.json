@@ -1,0 +1,17 @@
+{
+  "engine": "webkit",
+  "input": "touch",
+  "manifest": "standalone",
+  "support": {
+    "worker": true,
+    "cache": true,
+    "secure": true
+  },
+  "cached": 8,
+  "binaryDownloads": 1,
+  "offlinePageRequests": 0,
+  "resume": true,
+  "continued": true,
+  "daily": true,
+  "web": "a5606c3e9aab8c58ee7679c240fcec360237ee72c77747f6744435026f02c05e"
+}
